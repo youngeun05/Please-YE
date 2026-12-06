@@ -1,0 +1,60 @@
+2026-12-06 18:28:16 start | device /sys/bus/pci/devices/0001:01:00.0 | boot 56f268a3-6315-461c-8bdd-6771b32ff274 | up 11937.59 s
+2026-12-06 18:28:16 driver params: force_desc_page_size=0 force_hailo10h_legacy_mode=N no_power_mode=Y o_dbg=5 support_soft_reset=Y 
+2026-12-06 18:28:16 probe after 0 min idle | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=44.4'C hailo_procs=0
+2026-12-06 18:28:16   identify: Firmware Version: 5.1.1 (release,app) Device Architecture: HAILO10H
+2026-12-06 18:28:26   run.sh 10 s: 813 ITER | stderr: 
+2026-12-06 18:33:26 idle 5/20 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=42.8'C hailo_procs=0
+2026-12-06 18:38:27 idle 10/20 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=43.3'C hailo_procs=0
+2026-12-06 18:43:27 idle 15/20 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.7'C hailo_procs=0
+2026-12-06 18:48:27 idle 20/20 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.7'C hailo_procs=0
+2026-12-06 18:48:27 probe after 20 min idle | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=42.8'C hailo_procs=0
+2026-12-06 18:48:27   identify: Firmware Version: 5.1.1 (release,app) Device Architecture: HAILO10H
+2026-12-06 18:48:37   run.sh 10 s: 811 ITER | stderr: 
+2026-12-06 18:53:37 idle 5/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.7'C hailo_procs=0
+2026-12-06 18:58:37 idle 10/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 19:03:37 idle 15/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 19:08:37 idle 20/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 19:13:37 idle 25/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 19:18:37 idle 30/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 19:23:37 idle 35/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 19:28:37 idle 40/40 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 19:28:37 probe after 40 min idle | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.7'C hailo_procs=0
+2026-12-06 19:28:37   identify: Firmware Version: 5.1.1 (release,app) Device Architecture: HAILO10H
+2026-12-06 19:28:47   run.sh 10 s: 812 ITER | stderr: 
+2026-12-06 19:33:47 idle 5/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=42.2'C hailo_procs=0
+2026-12-06 19:38:47 idle 10/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 19:43:47 idle 15/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 19:48:47 idle 20/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 19:53:47 idle 25/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 19:58:47 idle 30/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 20:03:47 idle 35/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 20:08:47 idle 40/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 20:13:47 idle 45/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 20:18:48 idle 50/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 20:23:48 idle 55/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 20:28:48 idle 60/60 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 20:28:48 probe after 60 min idle | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 20:28:48   identify: Firmware Version: 5.1.1 (release,app) Device Architecture: HAILO10H
+2026-12-06 20:28:58   run.sh 10 s: 810 ITER | stderr: 
+2026-12-06 20:33:58 idle 5/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 20:38:58 idle 10/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.7'C hailo_procs=0
+2026-12-06 20:43:58 idle 15/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 20:48:58 idle 20/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 20:53:58 idle 25/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 20:58:58 idle 30/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 21:03:58 idle 35/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 21:08:58 idle 40/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 21:13:58 idle 45/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 21:18:58 idle 50/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 21:23:58 idle 55/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 21:28:58 idle 60/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 21:33:58 idle 65/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 21:38:58 idle 70/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 21:43:58 idle 75/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 21:48:58 idle 80/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.6'C hailo_procs=0
+2026-12-06 21:53:58 idle 85/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=41.1'C hailo_procs=0
+2026-12-06 21:58:58 idle 90/90 min | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=39.5'C hailo_procs=0
+2026-12-06 21:58:58 probe after 90 min idle | runtime=active control=on d=D0 link=8.0 GT/s PCIe/x1 aspm=default performance [powersave] powersupersave  temp=40.0'C hailo_procs=0
+2026-12-06 21:58:58   identify: Firmware Version: 5.1.1 (release,app) Device Architecture: HAILO10H
+2026-12-06 21:59:09   run.sh 10 s: 812 ITER | stderr: 
+2026-12-06 21:59:09 ALL OK: the NPU opened after every idle gap (20, 40, 60, 90 min)
