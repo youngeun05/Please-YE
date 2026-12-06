@@ -1,0 +1,5 @@
+Running streaming inference (/home/pleaseye/bench/models/yolo11n_kitti_h10.hef):
+  Transform data: true
+    Type:      auto
+    Quantized: true
+[HailoRT CLI] [error] CHECK failed - The "run" command is not supported for this device type! Use "run2" instead.

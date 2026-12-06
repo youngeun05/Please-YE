@@ -1,0 +1,22 @@
+{
+    "time": "Sun Dec  6 18:26:42 2026",
+    "inference_mode": "full_async",
+    "network_groups": [
+        {
+            "name": "yolo11n_kitti",
+            "full_hef_path": "/home/pleaseye/bench/models/yolo11n_kitti_h10.hef",
+            "FPS": "209.471546"
+        }
+    ],
+    "time_to_run": "15.00 seconds",
+    "devices": [
+        {
+            "device_id": "0001:01:00.0",
+            "temperature": {
+                "min": "46.118000 C",
+                "max": "51.277000 C",
+                "average": "50.063730 C"
+            }
+        }
+    ]
+}

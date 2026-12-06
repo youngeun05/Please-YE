@@ -1,0 +1,2 @@
+[HailoRT CLI] [error] CHECK failed - Power measurement not supported. Disable the measure-power option
+[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_INVALID_OPERATION(6)

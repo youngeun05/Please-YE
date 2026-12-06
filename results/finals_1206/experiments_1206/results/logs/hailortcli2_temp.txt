@@ -1,0 +1,112 @@
+[>                   ]   0% 00:00:15
+yolo11n_kitti: fps: 0.00
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 46.27 C
+	Maximum chip temperature: 46.27 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[>                   ]   6% 00:00:14
+yolo11n_kitti: fps: 200.97
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 47.89 C
+	Maximum chip temperature: 48.70 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=>                  ]  13% 00:00:13
+yolo11n_kitti: fps: 201.68
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 48.55 C
+	Maximum chip temperature: 49.56 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[===>                ]  20% 00:00:12
+yolo11n_kitti: fps: 201.99
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 48.98 C
+	Maximum chip temperature: 50.01 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[====>               ]  27% 00:00:11
+yolo11n_kitti: fps: 202.15
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 49.27 C
+	Maximum chip temperature: 50.32 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=====>              ]  33% 00:00:10
+yolo11n_kitti: fps: 202.27
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 49.51 C
+	Maximum chip temperature: 50.57 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=======>            ]  40% 00:00:09
+yolo11n_kitti: fps: 202.34
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 49.71 C
+	Maximum chip temperature: 50.77 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[========>           ]  47% 00:00:08
+yolo11n_kitti: fps: 202.35
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 49.87 C
+	Maximum chip temperature: 50.92 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=========>          ]  53% 00:00:07
+yolo11n_kitti: fps: 202.40
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.00 C
+	Maximum chip temperature: 51.08 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[===========>        ]  60% 00:00:06
+yolo11n_kitti: fps: 202.44
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.12 C
+	Maximum chip temperature: 51.18 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[============>       ]  67% 00:00:05
+yolo11n_kitti: fps: 202.45
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.24 C
+	Maximum chip temperature: 51.33 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=============>      ]  73% 00:00:04
+yolo11n_kitti: fps: 202.49
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.34 C
+	Maximum chip temperature: 51.48 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[===============>    ]  80% 00:00:03
+yolo11n_kitti: fps: 202.48
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.43 C
+	Maximum chip temperature: 51.48 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[================>   ]  87% 00:00:02
+yolo11n_kitti: fps: 202.48
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.52 C
+	Maximum chip temperature: 51.58 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[=================>  ]  93% 00:00:01
+yolo11n_kitti: fps: 202.49
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.60 C
+	Maximum chip temperature: 51.68 C
+[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[F[2K[===================>] 100% 00:00:00
+yolo11n_kitti: fps: 202.46
+
+Measurements for device 0001:01:00.0
+	Minimum chip temperature: 46.27 C
+	Average chip temperature: 50.67 C
+	Maximum chip temperature: 51.78 C

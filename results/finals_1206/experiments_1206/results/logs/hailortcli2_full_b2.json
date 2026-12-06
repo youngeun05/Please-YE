@@ -1,0 +1,13 @@
+{
+    "time": "Sun Dec  6 18:23:26 2026",
+    "inference_mode": "full_async",
+    "network_groups": [
+        {
+            "name": "yolo11n_kitti",
+            "full_hef_path": "/home/pleaseye/bench/models/yolo11n_kitti_h10.hef",
+            "hw_latency": 4.302236,
+            "overall_latency": 15.43618
+        }
+    ],
+    "time_to_run": "20.00 seconds"
+}

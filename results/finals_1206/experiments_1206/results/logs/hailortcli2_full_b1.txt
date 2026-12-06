@@ -1,0 +1,43 @@
+[HailoRT CLI] [warning] Measuring latency; frames are sent one at a time and FPS will not be measured
+[>                   ]   0% 00:00:20
+yolo11n_kitti:
+[F[2K[F[2K[>                   ]   5% 00:00:19
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.39 ms
+[F[2K[F[2K[=>                  ]  10% 00:00:18
+yolo11n_kitti: hw latency: 4.29 ms | overall latency: 13.27 ms
+[F[2K[F[2K[==>                 ]  15% 00:00:17
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.24 ms
+[F[2K[F[2K[===>                ]  20% 00:00:16
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.22 ms
+[F[2K[F[2K[====>               ]  25% 00:00:15
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.21 ms
+[F[2K[F[2K[=====>              ]  30% 00:00:14
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.21 ms
+[F[2K[F[2K[======>             ]  35% 00:00:13
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.20 ms
+[F[2K[F[2K[=======>            ]  40% 00:00:12
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.20 ms
+[F[2K[F[2K[========>           ]  45% 00:00:11
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.20 ms
+[F[2K[F[2K[=========>          ]  50% 00:00:10
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.20 ms
+[F[2K[F[2K[==========>         ]  55% 00:00:09
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[===========>        ]  60% 00:00:08
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[============>       ]  65% 00:00:07
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[=============>      ]  70% 00:00:06
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[==============>     ]  75% 00:00:05
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[===============>    ]  80% 00:00:04
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[================>   ]  85% 00:00:03
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[=================>  ]  90% 00:00:02
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[==================> ]  95% 00:00:01
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms
+[F[2K[F[2K[===================>] 100% 00:00:00
+yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.18 ms

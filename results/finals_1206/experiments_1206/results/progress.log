@@ -20,3 +20,53 @@
 2026-12-06 16:27:19 start final_60min (/home/pleaseye/bench, 60 min)
 2026-12-06 17:27:22 end   final_60min exit 0 |  처리율 85.4028 /s| 지연 p50/p99 11.69 / 12.083 ms| 콜드 스타트 0.753 s| 피크 메모리 116.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
 2026-12-06 17:28:22 ALL DONE
+2026-12-06 17:38:56 extra: audio services: inactive inactive inactive
+2026-12-06 17:38:56 start abl_a5_final_pipe_10min (/home/pleaseye/exp/a5, 10 min)
+2026-12-06 17:48:57 end   abl_a5_final_pipe_10min exit 0 |  처리율 107.5297 /s| 지연 p50/p99 12.781 / 12.999 ms| 콜드 스타트 0.753 s| 피크 메모리 118.1 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 17:49:57 start conf0001_final_5min (/home/pleaseye/exp/a6, 5 min)
+2026-12-06 17:54:58 end   conf0001_final_5min exit 0 |  처리율 81.0737 /s| 지연 p50/p99 12.197 / 13.307 ms| 콜드 스타트 0.752 s| 피크 메모리 116.6 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 17:55:58 start hailortcli batch 1
+2026-12-06 17:55:58 end   hailortcli batch 1 exit 6 | 
+2026-12-06 17:56:13 start hailortcli batch 2
+2026-12-06 17:56:13 end   hailortcli batch 2 exit 6 | 
+2026-12-06 17:56:28 start hailortcli batch 4
+2026-12-06 17:56:28 end   hailortcli batch 4 exit 6 | 
+2026-12-06 17:56:43 start hailortcli batch 8
+2026-12-06 17:56:43 end   hailortcli batch 8 exit 6 | 
+2026-12-06 17:56:58 start hailortcli power probe
+2026-12-06 17:56:58 end   hailortcli power probe exit 6 | [HailoRT CLI] [error] CHECK failed - The "run" command is not supported for this device type! Use "run2" instead.
+2026-12-06 17:57:28 start power idle (3 min)
+2026-12-06 18:00:28 end   power idle
+2026-12-06 18:00:28 start power_sync_3min (/home/pleaseye/bench, 3 min)
+2026-12-06 18:03:29 end   power_sync_3min exit 0 |  처리율 85.1181 /s| 지연 p50/p99 11.688 / 12.109 ms| 콜드 스타트 0.752 s| 피크 메모리 116.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 18:04:29 start power_pipe_3min (/home/pleaseye/exp/a5, 3 min)
+2026-12-06 18:07:30 end   power_pipe_3min exit 0 |  처리율 107.2749 /s| 지연 p50/p99 12.766 / 13.247 ms| 콜드 스타트 0.752 s| 피크 메모리 118.0 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 18:08:30 start 4 CPU burners
+2026-12-06 18:08:30 start load4cores_final_5min (/home/pleaseye/bench, 5 min)
+2026-12-06 18:13:31 end   load4cores_final_5min exit 0 |  처리율 65.1719 /s| 지연 p50/p99 15.585 / 20.118 ms| 콜드 스타트 0.959 s| 피크 메모리 116.5 MB| 프로세스 수 3개 (피크 메모리는 그룹 합)
+2026-12-06 18:13:31 stopped CPU burners
+2026-12-06 18:13:31 EXTRA DONE
+2026-12-06 18:22:36 start hailortcli2_full_b1
+2026-12-06 18:22:56 end   hailortcli2_full_b1 exit 0 | yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.19 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 13.18 ms
+2026-12-06 18:23:06 start hailortcli2_full_b2
+2026-12-06 18:23:27 end   hailortcli2_full_b2 exit 0 | yolo11n_kitti: hw latency: 4.30 ms | overall latency: 15.43 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 15.43 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 15.44 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 15.44 ms
+2026-12-06 18:23:37 start hailortcli2_full_b4
+2026-12-06 18:23:57 end   hailortcli2_full_b4 exit 0 | yolo11n_kitti: hw latency: 4.30 ms | overall latency: 20.33 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 20.33 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 20.33 ms|yolo11n_kitti: hw latency: 4.30 ms | overall latency: 20.32 ms
+2026-12-06 18:24:07 start hailortcli2_full_b8
+2026-12-06 18:24:28 end   hailortcli2_full_b8 exit 0 | yolo11n_kitti: hw latency: 4.31 ms | overall latency: 30.15 ms|yolo11n_kitti: hw latency: 4.31 ms | overall latency: 30.14 ms|yolo11n_kitti: hw latency: 4.31 ms | overall latency: 30.15 ms|yolo11n_kitti: hw latency: 4.31 ms | overall latency: 30.15 ms
+2026-12-06 18:24:38 start hailortcli2_raw_b1
+2026-12-06 18:24:38 end   hailortcli2_raw_b1 exit 7 | [HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7) - Failed to get default streams interface|[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)|[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)|[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)
+2026-12-06 18:24:48 start hailortcli2_power
+2026-12-06 18:24:48 end   hailortcli2_power exit 6 | [HailoRT CLI] [error] CHECK failed - Power measurement not supported. Disable the measure-power option|[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_INVALID_OPERATION(6)
+2026-12-06 18:24:58 start hailortcli2_temp
+2026-12-06 18:25:14 end   hailortcli2_temp exit 0 | yolo11n_kitti: fps: 202.46|	Minimum chip temperature: 46.27 C|	Average chip temperature: 50.67 C|	Maximum chip temperature: 51.78 C
+2026-12-06 18:25:24 RUN2 DONE
+2026-12-06 18:26:27 start hailortcli2_fps_b1
+2026-12-06 18:26:42 end   hailortcli2_fps_b1 exit 0 | yolo11n_kitti: fps: 209.46
+2026-12-06 18:26:52 start hailortcli2_fps_b2
+2026-12-06 18:27:08 end   hailortcli2_fps_b2 exit 0 | yolo11n_kitti: fps: 209.97
+2026-12-06 18:27:18 start hailortcli2_fps_b4
+2026-12-06 18:27:33 end   hailortcli2_fps_b4 exit 0 | yolo11n_kitti: fps: 209.38
+2026-12-06 18:27:43 start hailortcli2_fps_b8
+2026-12-06 18:27:59 end   hailortcli2_fps_b8 exit 0 | yolo11n_kitti: fps: 209.33
+2026-12-06 18:28:09 RUN2 FPS DONE

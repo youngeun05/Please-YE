@@ -1,0 +1,6 @@
+[HailoRT CLI] [warning] Measuring latency; frames are sent one at a time and FPS will not be measured
+[HailoRT] [error] Not supported. Did you try calling `create_configure_params` on H10? If so, use InferModel instead
+[HailoRT] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7) - Failed to get default streams interface
+[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)
+[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)
+[HailoRT CLI] [error] CHECK_SUCCESS failed with status=HAILO_NOT_IMPLEMENTED(7)

@@ -77,11 +77,16 @@ if abl:
     if fin:
         md.append(f"- A0 → A4 전체: p50 {base['p50']:.3f} → {fin['p50']:.3f} ms ({fin['p50'] / base['p50']:.2f}배), "
                   f"처리율 {base['thr']:.2f} → {fin['thr']:.2f}/s ({fin['thr'] / base['thr']:.2f}배)")
+    a5 = dict(abl).get("A5 최종 + 2단 파이프라인 (참고)")
+    if a5:
+        md.append("- A5는 전처리와 NPU를 겹치므로 구간 시간을 더해도 전체가 되지 않는다(그림에서 뺌). "
+                  f"동시 처리 장수 {a5['inflight']:.2f}.")
     md.append("")
 
-    fig, ax = plt.subplots(figsize=(8.4, 0.55 * len(abl) + 1.3), dpi=200)
-    labels = [l for l, _ in abl][::-1]
-    xs = [x for _, x in abl][::-1]
+    seq = [(l, x) for l, x in abl if not l.startswith("A5")]   # A5 overlaps stages: its segments do not add up
+    fig, ax = plt.subplots(figsize=(8.4, 0.55 * len(seq) + 1.3), dpi=200)
+    labels = [l for l, _ in seq][::-1]
+    xs = [x for _, x in seq][::-1]
     y = range(len(xs))
     left = [0.0] * len(xs)
     for key, color, name in (("pre", ORANGE, "전처리"), ("infer", BLUE, "추론 (NPU + HailoRT)"), ("post", AQUA, "후처리")):
@@ -151,6 +156,7 @@ if csv_path.exists():
 # ── 3. other conditions on the final system ─────────────────────────────────
 COND = [("abl_a4_final_10min", "보통 (다른 프로그램 없음)"),
         ("load2cores_final_10min", "CPU 코어 2개를 다른 프로그램이 100% 사용"),
+        ("load4cores_final_5min", "CPU 코어 4개 모두 다른 프로그램이 100% 사용 (5분)"),
         ("conf0001_final_5min", "점수 임계값 0.001 (정확도 채점 설정, 5분)"),
         ("final_60min", "60분 연속")]
 cond = [(label, row(r)) for name, label in COND if (r := load(name))]
@@ -167,6 +173,43 @@ if cond:
     md.append("선언 목표(75장/초, p50 13.3, p99 16.7, 130 MB, 변화율 1.03) 충족: " +
               ", ".join(f"{l.split(' (')[0]} {'충족' if ok(x) else '미달'}" for l, x in cond))
     md.append("")
+
+    # figure: throughput and latency per condition (two panels: different units, never a dual axis)
+    SHORT = {"abl_a4_final_10min": "보통 (단독 실행)", "final_60min": "60분 연속",
+             "conf0001_final_5min": "점수 임계값 0.001", "load2cores_final_10min": "CPU 2코어 다른 프로그램",
+             "load4cores_final_5min": "CPU 4코어 다른 프로그램", "abl_a5_final_pipe_10min": "2단 파이프라인 (참고)"}
+    figc = [(SHORT[n], row(r)) for n in SHORT if (r := load(n))][::-1]
+    fig, axes = plt.subplots(1, 2, figsize=(9.0, 0.42 * len(figc) + 1.4), dpi=200, sharey=True)
+    y = list(range(len(figc)))
+    ax = axes[0]
+    ax.barh(y, [x["thr"] for _, x in figc], color=BLUE, height=0.55)
+    for i, (_, x) in enumerate(figc):
+        ax.text(x["thr"] + 1.5, i, f"{x['thr']:.1f}", va="center", fontsize=7.5, color=INK)
+    ax.axvline(TARGETS["thr"], color=MUTED, ls=":", lw=1)
+    ax.text(TARGETS["thr"], len(figc) - 0.45, " 목표 75 이상", color=MUTED, fontsize=7.5, va="bottom")
+    ax.set_yticks(y, [l for l, _ in figc], fontsize=8, color=INK)
+    ax.set_xlim(0, 125)
+    ax.set_title("처리율 (장/초)", fontsize=9, color=INK, loc="left")
+    style(ax)
+    ax.grid(axis="y", visible=False)
+    ax = axes[1]
+    h = 0.36
+    ax.barh([i + h / 2 for i in y], [x["p50"] for _, x in figc], height=h, color=BLUE, label="p50 (중앙값)")
+    ax.barh([i - h / 2 for i in y], [x["p99"] for _, x in figc], height=h, color=ORANGE, label="p99 (느린 쪽 1%)")
+    for i, (_, x) in enumerate(figc):   # value inside the bar end, clear of the target lines
+        ax.text(x["p50"] - 0.25, i + h / 2, f"{x['p50']:.1f}", va="center", ha="right", fontsize=7, color="white")
+        ax.text(x["p99"] - 0.25, i - h / 2, f"{x['p99']:.1f}", va="center", ha="right", fontsize=7, color=INK)
+    for v, name, ha in ((TARGETS["p50"], "p50 목표 13.3 ", "right"), (TARGETS["p99"], " p99 목표 16.7", "left")):
+        ax.axvline(v, color=MUTED, ls=":", lw=1)
+        ax.text(v, len(figc) - 0.45, name, color=MUTED, fontsize=7, va="bottom", ha=ha)
+    ax.set_xlim(0, 24)
+    ax.set_title("지연 (ms)", fontsize=9, color=INK, loc="left")
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), fontsize=7.5, frameon=False, ncol=2)
+    style(ax)
+    ax.grid(axis="y", visible=False)
+    fig.tight_layout()
+    fig.savefig(RES / "fig_conditions.png", bbox_inches="tight")
+    plt.close(fig)
 
 r60 = load("final_60min")
 if r60:
@@ -221,6 +264,84 @@ if cs:
         md += ["", f"- 캐시 비운 5번: 평균 {st.mean(colds):.3f} s, 최소 {min(colds):.3f}, 최대 {max(colds):.3f} "
                    f"(공식 콜드 측정 {OFFICIAL['cold']} s, 목표 {TARGETS['cold']} s)."]
     md.append("")
+
+# ── 5. the NPU alone: hailortcli run, batch 1/2/4/8 ─────────────────────────
+CR, LF = chr(13), chr(10)   # hailortcli redraws its progress line with carriage returns
+
+
+def run2_json(name):
+    """hailortcli run2 -j output: (network-group dict, device dict) or None."""
+    p = LOGS / f"{name}.json"
+    if not p.exists():
+        return None
+    j = json.loads(p.read_text(encoding="utf-8"))
+    return j["network_groups"][0], (j.get("devices") or [{}])[0]
+
+
+hc = []
+for b in (1, 2, 4, 8):
+    lat, fps = run2_json(f"hailortcli2_full_b{b}"), run2_json(f"hailortcli2_fps_b{b}")
+    if lat or fps:
+        hw = float(lat[0]["hw_latency"]) if lat else None
+        ov = float(lat[0]["overall_latency"]) if lat else None
+        f_ = float(fps[0]["FPS"]) if fps else None
+        hc.append((b, f_, hw, ov))
+if hc:
+    md += ["## 5. NPU만 돌리기 (hailortcli run2, 무작위 입력, Python 전처리·후처리 없음)", "",
+           "| 배치 | 처리율 (장/초, 15초, 여러 장 겹쳐 보냄) | NPU 칩 처리 시간 (ms, 한 번에 한 묶음) | HailoRT 전체 지연 (ms, 한 묶음) | 한 장당 전체 지연 (ms) |",
+           "|---:|---:|---:|---:|---:|"]
+    for b, f_, hw, ov in hc:
+        md.append(f"| {b} | {f'{f_:.1f}' if f_ else '-'} | {f'{hw:.2f}' if hw else '-'} | {f'{ov:.2f}' if ov else '-'} | "
+                  f"{f'{ov / b:.2f}' if ov else '-'} |")
+    md += ["",
+           "- 지연 측정(`--measure-latency`)을 켜면 run2는 한 번에 한 묶음씩 보내고 처리율을 내지 않아서, 처리율은 따로 쟀다.",
+           "- 'NPU 칩 처리 시간'은 칩 안에서 걸린 시간, '전체 지연'은 HailoRT가 입력을 받아 상자 정리(NMS)까지 끝낸 시간이다. "
+           "무작위 입력은 실제 사진보다 상자 후보가 많을 수 있어 전체 지연은 참고값이다.",
+           "- Hailo-10H에서는 `hailortcli run`(run_extra.sh 8단계)이 지원되지 않고, `raw_async`(장치 스트림만), "
+           "`--measure-power`(칩 전력)도 지원되지 않는다는 오류가 났다(로그 그대로 보관)."]
+    tmp = run2_json("hailortcli2_fps_b1")
+    if tmp and tmp[1].get("temperature"):
+        t = tmp[1]["temperature"]
+        md.append(f"- 이때 NPU 칩 온도: 평균 {t['average'].split()[0][:5]} ℃, 최고 {t['max'].split()[0][:5]} ℃.")
+    md.append("")
+
+# ── 6. board power from the Pi 5 PMIC (SoC, memory and I/O rails; the NPU card is not on these rails) ──
+PM_RE = re.compile(r"^\s*(\S+)_([AV])\s+(?:current|volt)\(\d+\)=([-\d.]+)[AV]", re.M)
+
+
+def pmic_watts(path, trim_head=15, trim_tail=5):
+    """Mean of sum(V*I) over rails that report both, per 1-s sample; drops the first/last seconds (harness start/stop)."""
+    blocks = path.read_text(encoding="utf-8", errors="replace").split(LF + "T ")
+    w = []
+    for blk in blocks:
+        a, v = {}, {}
+        for name, kind, val in PM_RE.findall(blk):
+            (a if kind == "A" else v)[name] = float(val)
+        if a and v:
+            w.append(sum(a[k] * v[k] for k in a if k in v))
+    w = w[trim_head:len(w) - trim_tail] if len(w) > trim_head + trim_tail + 10 else w
+    return (st.mean(w), min(w), max(w), len(w)) if w else None
+
+
+pm_rows = []
+for name, label, run in (("power_idle_3min", "쉴 때 (아무것도 안 돌림)", None),
+                         ("power_sync_3min", "최종 시스템 (한 장씩)", "power_sync_3min"),
+                         ("power_pipe_3min", "2단 파이프라인 (참고)", "power_pipe_3min")):
+    f = LOGS / f"{name}.pmic.txt"
+    if f.exists() and (pwr := pmic_watts(f)):
+        r = load(run) if run else None
+        pm_rows.append((label, pwr, r["throughput_per_s"] if r else None))
+if pm_rows:
+    idle = pm_rows[0][1][0] if pm_rows[0][2] is None else None
+    md += ["## 6. Pi 보드 전력 (Pi 5 전원 관리 칩 PMIC 읽기, 1초 간격)", "",
+           "| 상태 | 평균 전력 (W) | 최저~최고 (W) | 처리율 (장/초) | 한 장당 에너지 (mJ) | 쉴 때 대비 늘어난 몫 (mJ/장) |",
+           "|---|---:|---:|---:|---:|---:|"]
+    for label, (mean, lo, hi, n), thr in pm_rows:
+        per = f"{mean / thr * 1000:.1f}" if thr else "-"
+        inc = f"{(mean - idle) / thr * 1000:.1f}" if thr and idle is not None else "-"
+        md.append(f"| {label} | {mean:.2f} | {lo:.2f}~{hi:.2f} | {f'{thr:.2f}' if thr else '-'} | {per} | {inc} |")
+    md += ["", "- PMIC는 Pi 본체(SoC·메모리·입출력) 전원 줄만 잰다. NPU 카드(M.2)의 전력은 들어가지 않으므로 "
+               "'Pi 쪽 CPU 부담'의 비교로만 쓴다. 측정 시작 15초·끝 5초는 하네스 시작·종료라서 뺐다.", ""]
 
 # ── progress log ─────────────────────────────────────────────────────────────
 prog = RES / "progress.log"
