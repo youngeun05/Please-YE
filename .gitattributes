@@ -5,3 +5,5 @@ bench/** text=auto eol=lf
 
 # Copies of harness output files: keep the bytes exactly as the harness wrote them on every checkout.
 results/finals_1206/harness_logs/** -text
+results/finals_1206/experiments_1206/results/logs/** -text
+results/finals_1206/experiments_1206/results/progress.log -text

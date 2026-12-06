@@ -1,0 +1,7 @@
+backend hailo10h (hailort 5.1.1, yolo11n_kitti_h10.hef, input 1248x384 letterbox scaleup=True NHCW, HailoRT NMS score>=0.25 iou=0.7 max/class=300) model sha256 40abee46e822228e83761e63d3dd48a8522e711d8ceeae8f3e0efde87b520ed6
+pre        p50    1.858  p99    1.902  max    2.223  mean    1.859
+infer      p50    9.016  p99    9.563  max    9.860  mean    9.047
+post       p50    0.248  p99    0.312  max    0.351  mean    0.258
+total      p50   11.135  p99   11.704  max   11.985  mean   11.164
+detections p50    4.000  p99   16.000  max   22.000  mean    5.057
+corr(detections, total) 0.879; images 1000

@@ -1,0 +1,22 @@
+2026-12-06 15:12:15 audio services: inactive inactive inactive
+2026-12-06 15:12:15 start abl_a0_1127system_10min (/home/pleaseye/exp/a0, 10 min)
+2026-12-06 15:22:16 end   abl_a0_1127system_10min exit 0 |  처리율 47.0944 /s| 지연 p50/p99 21.133 / 21.708 ms| 콜드 스타트 1.554 s| 피크 메모리 220.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 15:23:16 start abl_a1_cvt_10min (/home/pleaseye/exp/a1, 10 min)
+2026-12-06 15:33:17 end   abl_a1_cvt_10min exit 0 |  처리율 59.2554 /s| 지연 p50/p99 16.788 / 17.244 ms| 콜드 스타트 1.554 s| 피크 메모리 218.0 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 15:34:17 start abl_a2_cvt_headless_10min (/home/pleaseye/exp/a2, 10 min)
+2026-12-06 15:44:18 end   abl_a2_cvt_headless_10min exit 0 |  처리율 57.6042 /s| 지연 p50/p99 17.296 / 17.758 ms| 콜드 스타트 0.752 s| 피크 메모리 114.0 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 15:45:18 start abl_a3_nhcw_oldhef_10min (/home/pleaseye/exp/a3, 10 min)
+2026-12-06 15:55:19 end   abl_a3_nhcw_oldhef_10min exit 0 |  처리율 81.5735 /s| 지연 p50/p99 12.222 / 12.628 ms| 콜드 스타트 0.703 s| 피크 메모리 114.2 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 15:56:19 start abl_a4_final_10min (/home/pleaseye/bench, 10 min)
+2026-12-06 16:06:19 end   abl_a4_final_10min exit 0 |  처리율 84.7086 /s| 지연 p50/p99 11.774 / 12.157 ms| 콜드 스타트 0.752 s| 피크 메모리 116.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 16:07:19 start diverse_latency
+2026-12-06 16:08:06 end   diverse_latency exit 0
+2026-12-06 16:09:06 start 2 CPU burners
+2026-12-06 16:09:06 start load2cores_final_10min (/home/pleaseye/bench, 10 min)
+2026-12-06 16:19:07 end   load2cores_final_10min exit 0 |  처리율 80.8881 /s| 지연 p50/p99 12.273 / 12.656 ms| 콜드 스타트 0.752 s| 피크 메모리 116.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 16:20:07 stopped CPU burners
+2026-12-06 16:20:07 start cold_sim_repeat
+2026-12-06 16:26:19 end   cold_sim_repeat exit 0
+2026-12-06 16:27:19 start final_60min (/home/pleaseye/bench, 60 min)
+2026-12-06 17:27:22 end   final_60min exit 0 |  처리율 85.4028 /s| 지연 p50/p99 11.69 / 12.083 ms| 콜드 스타트 0.753 s| 피크 메모리 116.5 MB| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-06 17:28:22 ALL DONE

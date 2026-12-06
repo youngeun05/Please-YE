@@ -188,8 +188,16 @@ if r60:
     ax.set_xlabel("측정 시작 후 (분)", fontsize=8, color=MUTED)
     style(ax)
     ax = axes[1]
-    ax.plot([float(s["t_s"]) / 60 for s in smp if s["temp_max_c"]],
-            [float(s["temp_max_c"]) for s in smp if s["temp_max_c"]], color=BLUE, lw=1.2)
+    by_min = {}  # 1-s samples -> per-minute mean and range (the raw 1-s line is a 1-2 ℃ sensor-noise band)
+    for s in smp:
+        if s["temp_max_c"]:
+            by_min.setdefault(int(float(s["t_s"]) // 60), []).append(float(s["temp_max_c"]))
+    ks = sorted(k for k in by_min if k < len(pm))
+    xm = [k + 0.5 for k in ks]
+    ax.fill_between(xm, [min(by_min[k]) for k in ks], [max(by_min[k]) for k in ks],
+                    color=BLUE, alpha=0.15, lw=0, label="1분 안의 최저~최고")
+    ax.plot(xm, [sum(by_min[k]) / len(by_min[k]) for k in ks], color=BLUE, lw=2, label="1분 평균")
+    ax.legend(loc="lower right", fontsize=7.5, frameon=False)
     ax.axhline(80, color=MUTED, ls=":", lw=1)
     ax.text(len(pm), 80, "Pi 클럭 제한 시작 80 ℃", color=MUTED, fontsize=7.5, ha="right", va="bottom")
     ax.set_ylim(35, 85)

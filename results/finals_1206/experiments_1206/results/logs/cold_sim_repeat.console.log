@@ -1,0 +1,6 @@
+cold1: cold_start 1.354 s, peak 116.3 MB, 83.8065/s, p50 11.678, p99 12.068, exit 0  [dropped 48020 files in 1.8 s]
+cold2: cold_start 1.305 s, peak 116.5 MB, 83.4474/s, p50 11.711, p99 12.106, exit 0  [dropped 48020 files in 0.2 s]
+cold3: cold_start 1.355 s, peak 116.3 MB, 83.628/s, p50 11.682, p99 12.061, exit 0  [dropped 48020 files in 0.2 s]
+cold4: cold_start 1.304 s, peak 116.5 MB, 83.3579/s, p50 11.724, p99 12.108, exit 0  [dropped 48020 files in 0.2 s]
+cold5: cold_start 1.354 s, peak 116.5 MB, 83.6004/s, p50 11.68, p99 12.051, exit 0  [dropped 48020 files in 0.2 s]
+warm: cold_start 0.752 s, peak 116.5 MB, 84.5613/s, p50 11.681, p99 12.115, exit 0  [warm (right after the previous round)]
