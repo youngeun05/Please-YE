@@ -1,0 +1,122 @@
+{
+ "team": "영은아부탁해",
+ "label": "test",
+ "harness_version": "0.9.2",
+ "elapsed_s": 300.03,
+ "iterations": 30563,
+ "throughput_per_s": 101.8671,
+ "cold_start_s": 0.753,
+ "latency_ms": {
+  "total": {
+   "n": 30563,
+   "p50": 13.248,
+   "p90": 13.336,
+   "p99": 13.441,
+   "min": 12.477,
+   "max": 14.5,
+   "mean": 13.246
+  },
+  "pre": {
+   "n": 30563,
+   "p50": 2.305,
+   "p90": 2.353,
+   "p99": 2.4,
+   "min": 1.691,
+   "max": 3.274,
+   "mean": 2.3
+  },
+  "infer": {
+   "n": 30563,
+   "p50": 9.669,
+   "p90": 9.87,
+   "p99": 9.996,
+   "min": 9.202,
+   "max": 11.037,
+   "mean": 9.676
+  },
+  "post": {
+   "n": 30563,
+   "p50": 0.277,
+   "p90": 0.303,
+   "p99": 0.326,
+   "min": 0.22,
+   "max": 0.425,
+   "mean": 0.281
+  }
+ },
+ "per_minute": [
+  {
+   "minute": 0,
+   "n": 6060,
+   "p50": 13.229,
+   "p99": 13.431,
+   "temp_max": 49.6,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 1,
+   "n": 6128,
+   "p50": 13.246,
+   "p99": 13.436,
+   "temp_max": 50.7,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 2,
+   "n": 6126,
+   "p50": 13.253,
+   "p99": 13.462,
+   "temp_max": 50.7,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 3,
+   "n": 6127,
+   "p50": 13.25,
+   "p99": 13.428,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 4,
+   "n": 6122,
+   "p50": 13.259,
+   "p99": 13.443,
+   "temp_max": 52.4,
+   "cpu_khz_min": 1800000
+  }
+ ],
+ "latency_drift_last_over_first": 1.0023,
+ "latency_drift_excl_first_min": 1.001,
+ "peak_rss_mb": 115.8,
+ "peak_rss_sampled_mb": 115.8,
+ "peak_rss_direct_child_mb": 115.8,
+ "proc_count_max": 1,
+ "temp_max_c": 52.4,
+ "temp_start_c": 46.9,
+ "cpu_khz_min": 1800000,
+ "reported_time_over_elapsed": 1.3493,
+ "avg_in_flight": 1.3493,
+ "segment_sum_over_total_p50": 0.9248,
+ "quality_reported": {},
+ "malformed_lines": 0,
+ "child_exit_code": 0,
+ "needed_sigkill": false,
+ "env_after": {
+  "temp": {
+   "ok": true,
+   "rc": 0,
+   "raw": "temp=52.1'C"
+  },
+  "clock_arm": {
+   "ok": true,
+   "rc": 0,
+   "raw": "frequency(0)=2400020480"
+  },
+  "throttled": {
+   "ok": true,
+   "rc": 0,
+   "raw": "throttled=0x0"
+  }
+ }
+}

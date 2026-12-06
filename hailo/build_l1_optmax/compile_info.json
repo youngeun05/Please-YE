@@ -1,0 +1,17 @@
+{
+  "dfc": "5.1.0",
+  "hw_arch": "hailo10h",
+  "compiled_from": {
+    "har": "/mnt/d/hailo_work/build_l1/yolo11n_kitti_quantized.har",
+    "sha256": "455879c527408e166538587feaa3c5cae9168e4d8cc7ebaa2b365a9e84c9fc6a"
+  },
+  "alls": "normalization1 = normalization([0.0, 0.0, 0.0], [255.0, 255.0, 255.0])\nchange_output_activation(conv54, sigmoid)\nchange_output_activation(conv65, sigmoid)\nchange_output_activation(conv80, sigmoid)\nnms_postprocess(\"yolo11n_kitti_nms_config.json\", meta_arch=yolov8, engine=cpu)\nallocator_param(width_splitter_defuse=disabled)\nmodel_optimization_config(calibration, batch_size=8, calibset_size=64)\nmodel_optimization_flavor(optimization_level=1, compression_level=0)\nperformance_param(compiler_optimization_level=max)\n",
+  "extra": [
+    "performance_param(compiler_optimization_level=max)"
+  ],
+  "seconds": {
+    "compile": 2121.6
+  },
+  "hef_sha256": "40abee46e822228e83761e63d3dd48a8522e711d8ceeae8f3e0efde87b520ed6",
+  "hef_bytes": 8035224
+}

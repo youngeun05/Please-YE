@@ -1,0 +1,322 @@
+{
+ "team": "영은아부탁해",
+ "label": "cold",
+ "harness_version": "0.9.2",
+ "elapsed_s": 1800.04,
+ "iterations": 84875,
+ "throughput_per_s": 47.1519,
+ "cold_start_s": 3.608,
+ "latency_ms": {
+  "total": {
+   "n": 84875,
+   "p50": 21.115,
+   "p90": 21.417,
+   "p99": 21.674,
+   "min": 19.28,
+   "max": 22.224,
+   "mean": 21.137
+  },
+  "pre": {
+   "n": 84875,
+   "p50": 6.056,
+   "p90": 6.259,
+   "p99": 6.5,
+   "min": 4.61,
+   "max": 7.057,
+   "mean": 6.103
+  },
+  "infer": {
+   "n": 84875,
+   "p50": 14.752,
+   "p90": 14.994,
+   "p99": 15.178,
+   "min": 14.249,
+   "max": 15.44,
+   "mean": 14.766
+  },
+  "post": {
+   "n": 84875,
+   "p50": 0.255,
+   "p90": 0.281,
+   "p99": 0.305,
+   "min": 0.204,
+   "max": 1.895,
+   "mean": 0.262
+  }
+ },
+ "per_minute": [
+  {
+   "minute": 0,
+   "n": 2668,
+   "p50": 21.111,
+   "p99": 21.697,
+   "temp_max": 49.0,
+   "cpu_khz_min": 1700000
+  },
+  {
+   "minute": 1,
+   "n": 2834,
+   "p50": 21.111,
+   "p99": 21.697,
+   "temp_max": 49.6,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 2,
+   "n": 2835,
+   "p50": 21.111,
+   "p99": 21.64,
+   "temp_max": 50.1,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 3,
+   "n": 2836,
+   "p50": 21.105,
+   "p99": 21.626,
+   "temp_max": 50.1,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 4,
+   "n": 2834,
+   "p50": 21.112,
+   "p99": 21.693,
+   "temp_max": 50.1,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 5,
+   "n": 2836,
+   "p50": 21.109,
+   "p99": 21.612,
+   "temp_max": 50.7,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 6,
+   "n": 2834,
+   "p50": 21.123,
+   "p99": 21.665,
+   "temp_max": 50.7,
+   "cpu_khz_min": 1700000
+  },
+  {
+   "minute": 7,
+   "n": 2835,
+   "p50": 21.122,
+   "p99": 21.711,
+   "temp_max": 51.2,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 8,
+   "n": 2836,
+   "p50": 21.114,
+   "p99": 21.649,
+   "temp_max": 51.2,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 9,
+   "n": 2835,
+   "p50": 21.112,
+   "p99": 21.693,
+   "temp_max": 51.2,
+   "cpu_khz_min": 1700000
+  },
+  {
+   "minute": 10,
+   "n": 2833,
+   "p50": 21.121,
+   "p99": 21.681,
+   "temp_max": 51.2,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 11,
+   "n": 2833,
+   "p50": 21.122,
+   "p99": 21.698,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1700000
+  },
+  {
+   "minute": 12,
+   "n": 2836,
+   "p50": 21.123,
+   "p99": 21.69,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 13,
+   "n": 2834,
+   "p50": 21.117,
+   "p99": 21.662,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 14,
+   "n": 2833,
+   "p50": 21.122,
+   "p99": 21.69,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 15,
+   "n": 2832,
+   "p50": 21.126,
+   "p99": 21.67,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 16,
+   "n": 2834,
+   "p50": 21.118,
+   "p99": 21.686,
+   "temp_max": 52.4,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 17,
+   "n": 2835,
+   "p50": 21.122,
+   "p99": 21.674,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 18,
+   "n": 2833,
+   "p50": 21.123,
+   "p99": 21.671,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 19,
+   "n": 2835,
+   "p50": 21.118,
+   "p99": 21.657,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 20,
+   "n": 2836,
+   "p50": 21.095,
+   "p99": 21.672,
+   "temp_max": 52.4,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 21,
+   "n": 2835,
+   "p50": 21.113,
+   "p99": 21.632,
+   "temp_max": 52.4,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 22,
+   "n": 2836,
+   "p50": 21.105,
+   "p99": 21.672,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 23,
+   "n": 2837,
+   "p50": 21.114,
+   "p99": 21.656,
+   "temp_max": 53.5,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 24,
+   "n": 2834,
+   "p50": 21.116,
+   "p99": 21.696,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 25,
+   "n": 2835,
+   "p50": 21.11,
+   "p99": 21.668,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 26,
+   "n": 2834,
+   "p50": 21.108,
+   "p99": 21.651,
+   "temp_max": 54.0,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 27,
+   "n": 2838,
+   "p50": 21.109,
+   "p99": 21.654,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 28,
+   "n": 2835,
+   "p50": 21.11,
+   "p99": 21.687,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 29,
+   "n": 2834,
+   "p50": 21.111,
+   "p99": 21.657,
+   "temp_max": 52.9,
+   "cpu_khz_min": 1800000
+  }
+ ],
+ "latency_drift_last_over_first": 1.0,
+ "latency_drift_excl_first_min": 1.0,
+ "peak_rss_mb": 219.1,
+ "peak_rss_sampled_mb": 219.1,
+ "peak_rss_direct_child_mb": 219.1,
+ "proc_count_max": 1,
+ "temp_max_c": 54.0,
+ "temp_start_c": 46.3,
+ "cpu_khz_min": 1700000,
+ "reported_time_over_elapsed": 0.9966,
+ "avg_in_flight": 0.9966,
+ "segment_sum_over_total_p50": 0.9997,
+ "quality_reported": {},
+ "malformed_lines": 0,
+ "child_exit_code": 0,
+ "needed_sigkill": false,
+ "env_after": {
+  "temp": {
+   "ok": true,
+   "rc": 0,
+   "raw": "temp=52.1'C"
+  },
+  "clock_arm": {
+   "ok": true,
+   "rc": 0,
+   "raw": "frequency(0)=2400027136"
+  },
+  "throttled": {
+   "ok": true,
+   "rc": 0,
+   "raw": "throttled=0x0"
+  }
+ }
+}

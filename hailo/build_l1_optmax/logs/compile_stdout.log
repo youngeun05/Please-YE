@@ -1,0 +1,1447 @@
+normalization1 = normalization([0.0, 0.0, 0.0], [255.0, 255.0, 255.0])
+change_output_activation(conv54, sigmoid)
+change_output_activation(conv65, sigmoid)
+change_output_activation(conv80, sigmoid)
+nms_postprocess("yolo11n_kitti_nms_config.json", meta_arch=yolov8, engine=cpu)
+allocator_param(width_splitter_defuse=disabled)
+model_optimization_config(calibration, batch_size=8, calibset_size=64)
+model_optimization_flavor(optimization_level=1, compression_level=0)
+performance_param(compiler_optimization_level=max)
+
+~/hailo_dfc510/lib/python3.10/site-packages/hailo_sdk_client/runner/client_runner.py:15: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[info] Hailo HW architecture: hailo10h
+[info] ParsedPerformanceParam command, setting optimization_level(max=2)
+[info] Loading model script commands to yolo11n_kitti from string
+[info] ParsedPerformanceParam command, setting optimization_level(max=2)
+[info] Loading network parameters
+[info] Starting Hailo allocation and compilation flow
+[info] Adding an output layer after conv51
+[info] Adding an output layer after conv54
+[info] Adding an output layer after conv62
+[info] Adding an output layer after conv65
+[info] Adding an output layer after conv77
+[info] Adding an output layer after conv80
+[info] yolo11n_kitti Successful Pre Builder (duration: 0s)
+[?25l[F	[F	[F	[F	[F	[F	[F	[F	[F	[F	[F	[F	[F	[F	[?25h
+[info] Building optimization options for network layers...
+[info] Successfully built optimization options - 9s 687ms
+[info] yolo11n_kitti Successful Pre Partition (duration: 9s)
+[info] Trying to compile the network in a single context
+[error] yolo11n_kitti  Single Context Partition Failed (duration: 0s)
+[info] Single context flow failed: Recoverable single context error - Resources presolve failed: lcus=(142/80)
+[info] Using Multi-context flow
+[info] Resources optimization params: max_control_utilization=100%, max_compute_utilization=100%, max_compute_16bit_utilization=100%, max_memory_utilization (weights)=85%, max_input_aligner_utilization=100%, max_apu_utilization=100%
+[info] Finding the best partition to contexts...
+[info] Found valid partition to 2 contexts
+
+[info] Iteration #2 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 8.4%
+
+[info] Iteration #4 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 0.6%
+
+[info] Iteration #5 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 7.2%
+
+[info] Iteration #6 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 8.4%
+
+[info] Iteration #8 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 1.8%
+
+[info] Iteration #9 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 2.8%
+
+[info] Iteration #11 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.7%
+
+[info] Iteration #23 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 5.7%
+
+[info] Iteration #27 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.8%
+
+[info] Iteration #29 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.2%
+
+[info] Iteration #30 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.7%
+
+[info] Iteration #31 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.5%
+
+[info] Iteration #32 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 13.3%
+
+[info] Iteration #39 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.1%
+
+[info] Iteration #45 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.6%
+
+[info] Iteration #78 - 4 contexts,
+[info] Searching for a better partition...
+[<==>....................................] 
+[info] Partition to contexts finished successfully
+[info] Partitioner finished after 156 iterations, Time it took: 12m 50s 914ms
+Top common errors:
+#1 (14/26) Status: 32, Most common message: Splitter timeout reached
+#2 (12/26) Status: 141, Most common message:  Too many subclusters (241 > 240)
+[info] Applying selected partition to 4 contexts...
+[info] yolo11n_kitti Successful Multi Context Partition (duration: 12m 56s)
+[info] Validating layers feasibility
+[info] input_layer1: Pass
+[info] normalization1_sd1: Pass
+[info] normalization1_sd0: Pass
+[info] conv1_sd0: Pass
+[info] normalization1_sdc: Pass
+[info] conv1_sd3: Pass
+[info] conv1_sd4: Pass
+[info] conv4_sdc: Pass
+[info] conv22_d0: Pass
+[info] conv2_sd0: Pass
+[info] conv1_sd2: Pass
+[info] conv2_sd3: Pass
+[info] sh_from_normalization1_to_conv1_sd0-3_196: Pass
+[info] conv_feature_splitter1_1: Pass
+[info] conv1_sd1: Pass
+[info] conv5: Pass
+[info] conv2_sd2: Pass
+[info] conv2_sdc: Pass
+[info] conv_feature_splitter1_2: Pass
+[info] conv2_sd1: Pass
+[info] conv4_sd0: Pass
+[info] concat_w_from_conv1_sd0-3_to_conv1_sdc: Pass
+[info] conv4_sd1: Pass
+[info] conv1_sdc: Pass
+[info] conv_feature_splitter2_1: Pass
+[info] smuffers_shortcut_concat1_to_conv6_749: Pass
+[info] conv6_sdc: Pass
+[info] conv10: Pass
+[info] conv7_sd1: Pass
+[info] ew_add2: Pass
+[info] conv7_sd2: Pass
+[info] conv7_sdc: Pass
+[info] conv6_sd0: Pass
+[info] conv9: Pass
+[info] concat1: Pass
+[info] conv_feature_splitter2_2: Pass
+[info] conv7_sd0: Pass
+[info] ew_add1: Pass
+[info] conv11_d0: Pass
+[info] concat2: Pass
+[info] conv6_sd1: Pass
+[info] conv11_d1: Pass
+[info] conv7_sd3: Pass
+[info] conv12_sdc: Pass
+[info] conv16: Pass
+[info] conv17: Pass
+[info] conv_feature_splitter3_1: Pass
+[info] conv_feature_splitter3_2: Pass
+[info] conv15: Pass
+[info] conv11_dc: Pass
+[info] ew_add3: Pass
+[info] conv12_sd1: Pass
+[info] conv18: Pass
+[info] conv20: Pass
+[info] conv14: Pass
+[info] concat3: Pass
+[info] conv12_sd2: Pass
+[info] conv12_sd0: Pass
+[info] conv19: Pass
+[info] ew_add4: Pass
+[info] conv22_dc: Pass
+[info] conv_feature_splitter4_1: Pass
+[info] conv_feature_splitter4_2: Pass
+[info] conv24: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5230: Pass
+[info] conv21: Pass
+[info] concat4: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5232: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5234: Pass
+[info] conv27: Pass
+[info] conv26: Pass
+[info] concat5: Pass
+[info] conv25: Pass
+[info] ew_add6: Pass
+[info] conv28: Pass
+[info] conv30: Pass
+[info] concat6: Pass
+[info] conv22_d1: Pass
+[info] conv1_sd5: Pass
+[info] conv29: Pass
+[info] conv31: Pass
+[info] ew_add5: Pass
+[info] maxpool2_lanes_feature_splitter: Pass
+[info] maxpool1_lanes_feature_splitter: Pass
+[info] conv32: Pass
+[info] conv49_sd1: Pass
+[info] maxpool2_lanes_2: Pass
+[info] concat13: Pass
+[info] maxpool2_lanes_concat: Pass
+[info] maxpool3_lanes_concat: Pass
+[info] conv_feature_splitter5_1: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5238: Pass
+[info] conv_feature_splitter6_2: Pass
+[info] maxpool3_lanes_feature_splitter: Pass
+[info] activation1: Pass
+[info] maxpool3_lanes_2: Pass
+[info] concat7: Pass
+[info] conv_feature_splitter5_2: Pass
+[info] conv33: Pass
+[info] matmul2_reshape: Pass
+[info] reduce_sum_softmax1: Pass
+[info] reduce_max_softmax1: Pass
+[info] conv_feature_splitter6_3: Pass
+[info] dw1_defuse_width_feature_reshape: Pass
+[info] ew_mult_softmax1: Pass
+[info] matmul1: Pass
+[info] conv38: Pass
+[info] conv37: Pass
+[info] conv39: Pass
+[info] dw1_defuse_reshape_hxf_to_w_transposed: Pass
+[info] matmul2: Pass
+[info] concat9: Pass
+[info] conv_feature_splitter7_1: Pass
+[info] resize1: Pass
+[info] conv42: Pass
+[info] ew_sub_softmax1: Pass
+[info] concat8: Pass
+[info] resize2_dc: Pass
+[info] resize2_d0: Pass
+[info] resize2_d1: Pass
+[info] conv47: Pass
+[info] concat10: Pass
+[info] ew_add10: Pass
+[info] conv46: Pass
+[info] conv_feature_splitter7_2: Pass
+[info] conv36: Pass
+[info] maxpool1_lanes_2: Pass
+[info] conv48: Pass
+[info] conv43: Pass
+[info] conv45: Pass
+[info] conv41: Pass
+[info] maxpool1_lanes_concat: Pass
+[info] conv49_sdc: Pass
+[info] conv_feature_splitter8_2: Pass
+[info] conv50_sd0: Pass
+[info] conv_feature_splitter8_1: Pass
+[info] concat12: Pass
+[info] concat11: Pass
+[info] conv_feature_splitter9_1: Pass
+[info] ew_add11: Pass
+[info] dw1_defuse_1x1: Pass
+[info] smuffers_shortcut_conv49_to_conv50_58: Pass
+[info] conv50_sd1: Pass
+[info] conv51: Pass
+[info] output_from_conv51_to_yolov8_nms_postprocess: Pass
+[info] conv50_sdc: Pass
+[info] conv_feature_splitter9_2: Pass
+[info] conv50_sd2: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5236: Pass
+[info] conv_feature_splitter6_1: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5240: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5243: Pass
+[info] conv49_sd2: Pass
+[info] conv56: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5235: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5246: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5231: Pass
+[info] dw2_sdc: Pass
+[info] dw2_sd0: Pass
+[info] conv49_sd0: Pass
+[info] dw3_sd0: Pass
+[info] conv52: Pass
+[info] dw3_sdc: Pass
+[info] conv53: Pass
+[info] dw3_sd1: Pass
+[info] dw2_sd2: Pass
+[info] dw2_sd1: Pass
+[info] dw3_sd2: Pass
+[info] sh_from_conv47_to_conv49_sd0-2_dw2_sd0_5253: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_0_to_yolo11n_kitti_context_1_5233: Pass
+[info] conv54: Pass
+[info] sh_from_conv58_to_conv59_sd0-3_3399: Pass
+[info] conv60_sd9: Pass
+[info] conv58_d0: Pass
+[info] concat14: Pass
+[info] conv67: Pass
+[info] conv59_sdc: Pass
+[info] conv58_d2: Pass
+[info] dw5_sd0: Pass
+[info] concat_w_from_conv59_sd0-3_to_conv59_sdc: Pass
+[info] conv58_d1: Pass
+[info] conv58_dc: Pass
+[info] conv57_dc: Pass
+[info] concat15: Pass
+[info] conv59_sd2: Pass
+[info] conv59_sd0: Pass
+[info] conv59_sd1: Pass
+[info] conv59_sd3: Pass
+[info] conv60_sd0: Pass
+[info] sh_from_conv58_to_conv60_sd4-7_409: Pass
+[info] conv59_sd4: Pass
+[info] concat_w_from_conv60_sd0-3_to_conv60_sdc: Pass
+[info] conv60_sd1: Pass
+[info] conv60_sd5: Pass
+[info] conv60_sd6: Pass
+[info] conv60_sdc: Pass
+[info] sh_from_conv58_to_conv60_sd0-3_401: Pass
+[info] conv60_sd2: Pass
+[info] conv60_sd3: Pass
+[info] conv60_sd7: Pass
+[info] smuffers_shortcut_conv60_to_conv61_3015: Pass
+[info] conv57_d0: Pass
+[info] conv60_sd4: Pass
+[info] conv60_sd8: Pass
+[info] conv62: Pass
+[info] conv61_sd1: Pass
+[info] conv61_sdc: Pass
+[info] conv_feature_splitter10_1: Pass
+[info] concat_w_from_conv60_sd4-7_to_conv60_sdc: Pass
+[info] conv61_sd0: Pass
+[info] conv68: Pass
+[info] conv61_sd2: Pass
+[info] ew_add12: Pass
+[info] conv_feature_splitter10_2: Pass
+[info] dw4_d2: Pass
+[info] dw5_sd1: Pass
+[info] dw4_d4: Pass
+[info] dw4_d0: Pass
+[info] dw4_d3: Pass
+[info] dw5_sd2: Pass
+[info] conv70: Pass
+[info] dw4_fs: Pass
+[info] dw5_sdc: Pass
+[info] conv69: Pass
+[info] conv57_d1: Pass
+[info] dw4_dc: Pass
+[info] conv64: Pass
+[info] output_from_conv54_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv62_to_yolov8_nms_postprocess: Pass
+[info] conv63: Pass
+[info] output_from_conv65_to_yolov8_nms_postprocess: Pass
+[info] fs_from_dw4_fs_to_dw4_d0-3_90: Pass
+[info] dw4_d1: Pass
+[info] concat_f_from_dw4_d0-3_to_dw4_dc: Pass
+[info] ew_add13: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5237: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_2_to_yolo11n_kitti_context_3_5248: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5239: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5242: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5241: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5247: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_1_to_yolo11n_kitti_context_2_5244: Pass
+[info] concat16: Pass
+[info] conv73: Pass
+[info] conv65: Pass
+[info] conv72: Pass
+[info] conv71: Pass
+[info] concat17: Pass
+[info] ew_add14: Pass
+[info] sh_from_conv58_dc_to_sh_from_conv58_to_conv60_sd0-3_401_sh_from_conv58_to_conv60_sd4-7_409_conv60_sd8-9_5254: Pass
+[info] conv74_dc: Pass
+[info] conv74_d1: Pass
+[info] conv74_d2: Pass
+[info] conv76_dc: Pass
+[info] yolo11n_kitti_yolo11n_kitti_context_2_to_yolo11n_kitti_context_3_5249: Pass
+[info] dw6_d1: Pass
+[info] conv75_sdc: Pass
+[info] conv76_d0: Pass
+[info] conv74_d3: Pass
+[info] dw6_d0: Pass
+[info] conv74_d0: Pass
+[info] sh_from_conv74_to_conv75_sd0-3_1366: Pass
+[info] concat_w_from_conv75_sd0-3_to_conv75_sdc: Pass
+[info] dw6_d4: Pass
+[info] dw6_d5: Pass
+[info] conv76_d1: Pass
+[info] conv75_sd2: Pass
+[info] conv75_sd0: Pass
+[info] dw6_fs: Pass
+[info] conv75_sd1: Pass
+[info] dw6_d2: Pass
+[info] dw6_d3: Pass
+[info] output_from_conv77_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv80_to_yolov8_nms_postprocess: Pass
+[info] conv75_sd4: Pass
+[info] concat_f_from_dw6_d0-3_to_dw6_dc: Pass
+[info] fs_from_dw6_fs_to_dw6_d0-3_1282: Pass
+[info] conv75_sd3: Pass
+[info] conv80: Pass
+[info] conv77: Pass
+[info] dw6_dc: Pass
+[info] dw7_sd0: Pass
+[info] conv79: Pass
+[info] dw7_sd1: Pass
+[info] dw7_sdc: Pass
+[info] conv78: Pass
+[info] Layers feasibility validated successfully
+[info] Running resources allocation (mapping) flow, time per context: 9m 59s
+
+
+[info] Context:0/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3                                                                 
+
+  00:00
+[info] Context:0/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:03
+[info] Context:0/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:03
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:09
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:09
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          *          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:11
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:11
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          V          V          *          V          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:11
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          *          V          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:11
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          V          V          V       
+ worker1                                                                 
+ worker2                                                                 
+ worker3  *          *          *          *          *          *       
+
+  00:13
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          V          V          V       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:27
+[info] Context:0/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          V          V          V       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:27
+
+
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  *          *          *          *          *          *       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  *          *          *          *          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          *          *          *          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          *          *          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          *          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3  *          *          *          *          *          V       
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3  *          *          V          *          *          V       
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3  *          V          V          *          *          V       
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          *          V       
+ worker2                                                                 
+ worker3  V          V          V          *          *          V       
+
+  00:43
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          V          V       
+ worker2                                                                 
+ worker3  V          V          V          *          *          V       
+
+  00:44
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:44
+[info] Context:1/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:44
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:44
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:44
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          *          *          *          *          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:45
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          *          *          *          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:45
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          *          V          *          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          *          V       
+
+  00:45
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          *          V          *          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          *          V          V       
+
+  00:45
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          *          V          *          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          V          V          V       
+
+  00:45
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          *          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          V          V          V       
+
+  00:46
+[info] Context:1/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  V          V          V          V          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  V          V          V          V          V          V       
+
+  00:46
+
+
+[info] Context:2/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3                                                                 
+
+  00:47
+[info] Context:2/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3                                                                 
+
+  00:48
+[info] Context:2/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3                                                                 
+
+  00:48
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3                                                                 
+
+  00:48
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3                                                                 
+
+  00:48
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:49
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:49
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          *          *          *          *          *       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:50
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          *          *          *          *          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:51
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          *          *          *          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:51
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          *          *          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:51
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          V          *          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:51
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:52
+[info] Context:2/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  V          V          V          V          V          V       
+ worker2  *          *          *          *          *          *       
+ worker3  *          *          *          *          *          *       
+
+  00:52
+
+
+[info] Context:3/3 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0                                                                 
+ worker1                                                                 
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1                                                                 
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          *       
+ worker1  *          *          *          *          *          *       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          *          *          *          *          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          *          *          *          V          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          V          *          *          V          V       
+ worker2                                                                 
+ worker3                                                                 
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          V          *          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          *          *          *          V       
+ worker1  *          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  *          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          *          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:53
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          V          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2                                                                 
+ worker3  V          *          *          V          V          V       
+
+  00:54
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          V          V          V       
+ worker1  V          V          V          *          V          V       
+ worker2  V          V          V          V          V          V       
+ worker3  V          *          *          V          V          V       
+
+  00:55
+[info] Context:3/3 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  prepost 
+ worker0  *          *          V          V          V          V       
+ worker1  V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V       
+ worker3  V          *          *          V          V          V       
+
+  00:55
+
+[info] yolo11n_kitti_context_0 (yolo11n_kitti_context_0):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] yolo11n_kitti_context_1 (yolo11n_kitti_context_1):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] yolo11n_kitti_context_2 (yolo11n_kitti_context_2):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 1
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] yolo11n_kitti_context_3 (yolo11n_kitti_context_3):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] yolo11n_kitti Successful Allocation (duration: 56s)
+[info] Using Multi-context flow
+[info] Resources optimization params: max_control_utilization=90%, max_compute_utilization=90%, max_compute_16bit_utilization=90%, max_memory_utilization (weights)=85%, max_input_aligner_utilization=90%, max_apu_utilization=90%
+[info] Finding the best partition to contexts...
+[info] Found valid partition to 2 contexts
+
+[info] Iteration #2 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 2 contexts, Performance improved by 15.0%
+
+[info] Iteration #4 - 2 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 4.8%
+
+[info] Iteration #10 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 10.0%
+
+[info] Iteration #14 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.5%
+
+[info] Iteration #16 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.4%
+
+[info] Iteration #20 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.7%
+
+[info] Iteration #22 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.8%
+
+[info] Iteration #24 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 7.6%
+
+[info] Iteration #25 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 11.0%
+
+[info] Iteration #33 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.1%
+
+[info] Iteration #35 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.2%
+
+[info] Iteration #39 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 7.8%
+
+[info] Iteration #49 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.3%
+
+[info] Iteration #57 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.2%
+
+[info] Iteration #59 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.4%
+
+[info] Iteration #61 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.7%
+
+[info] Iteration #62 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.3%
+
+[info] Iteration #120 - 4 contexts,
+[info] Searching for a better partition...
+[<==>....................................] 
+[info] Partition to contexts finished successfully
+[info] Partitioner finished after 182 iterations, Time it took: 5m 52s 296ms
+Top common errors:
+#1 (2/2) Status: 141, Most common message: Automri finished with too many resources on context_0
+[info] Applying selected partition to 4 contexts...
+[info] yolo11n_kitti Successful Multi Context Partition (duration: 5m 59s)
+[info] Using Multi-context flow
+[info] Resources optimization params: max_control_utilization=80%, max_compute_utilization=80%, max_compute_16bit_utilization=80%, max_memory_utilization (weights)=80%, max_input_aligner_utilization=80%, max_apu_utilization=80%
+[info] Finding the best partition to contexts...
+[info] Found valid partition to 3 contexts
+
+[info] Iteration #2 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 14.0%
+
+[info] Iteration #6 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.2%
+
+[info] Iteration #10 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 15.6%
+
+[info] Iteration #14 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 4.3%
+
+[info] Iteration #18 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.2%
+
+[info] Iteration #20 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.5%
+
+[info] Iteration #21 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.2%
+
+[info] Iteration #23 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.0%
+
+[info] Iteration #24 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 11.0%
+
+[info] Iteration #29 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.9%
+
+[info] Iteration #31 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.3%
+
+[info] Iteration #39 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.4%
+
+[info] Iteration #41 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 2.8%
+
+[info] Iteration #47 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 5.0%
+
+[info] Iteration #48 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.7%
+
+[info] Iteration #56 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 0.9%
+
+[info] Iteration #57 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.4%
+
+[info] Iteration #59 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 1.3%
+
+[info] Iteration #91 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.7%
+
+[info] Iteration #94 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.4%
+
+[info] Iteration #97 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.1%
+
+[info] Iteration #99 - 4 contexts,
+[info] Searching for a better partition...
+[<==>....................................] 
+[info] Partition to contexts finished successfully
+[info] Partitioner finished after 160 iterations, Time it took: 4m 42s 63ms
+Top common errors:
+#1 (2/2) Status: 141, Most common message: Automri finished with too many resources on context_1
+[info] Applying selected partition to 4 contexts...
+[info] yolo11n_kitti Successful Multi Context Partition (duration: 4m 47s)
+[info] Using Multi-context flow
+[info] Resources optimization params: max_control_utilization=70%, max_compute_utilization=70%, max_compute_16bit_utilization=70%, max_memory_utilization (weights)=70%, max_input_aligner_utilization=70%, max_apu_utilization=70%
+[info] Finding the best partition to contexts...
+[info] Found valid partition to 3 contexts
+
+[info] Iteration #5 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 12.1%
+
+[info] Iteration #9 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 5.6%
+
+[info] Iteration #17 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.0%
+
+[info] Iteration #21 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.0%
+
+[info] Iteration #23 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 1.8%
+
+[info] Iteration #25 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 6.6%
+
+[info] Iteration #29 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 3.4%
+
+[info] Iteration #39 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.6%
+
+[info] Iteration #48 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.4%
+
+[info] Iteration #49 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.1%
+
+[info] Iteration #63 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.1%
+
+[info] Iteration #65 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 1.6%
+
+[info] Iteration #68 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 1.2%
+
+[info] Iteration #71 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.3%
+
+[info] Iteration #74 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.4%
+
+[info] Iteration #83 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.2%
+
+[info] Iteration #86 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.3%
+
+[info] Iteration #87 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 11.5%
+
+[info] Iteration #92 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 2.2%
+
+[info] Iteration #93 - 4 contexts,
+[info] Searching for a better partition...
+[<==>....................................] 
+[info] Partition to contexts finished successfully
+[info] Partitioner finished after 154 iterations, Time it took: 4m 28s 256ms
+Top common errors:
+#1 (5/5) Status: 141, Most common message: Automri finished with too many resources on context_1
+[info] Applying selected partition to 4 contexts...
+[info] yolo11n_kitti Successful Multi Context Partition (duration: 4m 34s)
+[info] Using Multi-context flow
+[info] Resources optimization params: max_control_utilization=60%, max_compute_utilization=60%, max_compute_16bit_utilization=60%, max_memory_utilization (weights)=60%, max_input_aligner_utilization=60%, max_apu_utilization=60%
+[info] Finding the best partition to contexts...
+[info] Found valid partition to 3 contexts
+
+[info] Iteration #5 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 3 contexts, Performance improved by 25.6%
+
+[info] Iteration #9 - 3 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 7.7%
+
+[info] Iteration #25 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.2%
+
+[info] Iteration #28 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.8%
+
+[info] Iteration #32 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.0%
+
+[info] Iteration #35 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 4.8%
+
+[info] Iteration #39 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 6.0%
+
+[info] Iteration #57 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 1.6%
+
+[info] Iteration #60 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.9%
+
+[info] Iteration #63 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 3.6%
+
+[info] Iteration #69 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 0.0%
+
+[info] Iteration #72 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 4 contexts, Performance improved by 4.2%
+
+[info] Iteration #73 - 4 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 5 contexts, Performance improved by 5.6%
+
+[info] Iteration #119 - 5 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 5 contexts, Performance improved by 1.8%
+
+[info] Iteration #155 - 5 contexts,
+[info] Searching for a better partition...
+[info] Found valid partition to 5 contexts, Performance improved by 4.2%
+
+[info] Iteration #173 - 5 contexts,
+[info] Searching for a better partition...
+[<==>....................................] 
+[info] Partition to contexts finished successfully
+[info] Partitioner finished after 269 iterations, Time it took: 5m 17s 886ms
+Top common errors:
+#1 (6/6) Status: 141, Most common message: Automri finished with too many resources on context_1
+[info] Applying selected partition to 5 contexts...
+[info] yolo11n_kitti Successful Multi Context Partition (duration: 5m 22s)
+[info] yolo11n_kitti_context_0 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_0 | 100%                | 95.8%               | 43.8%              |
+[info] | cluster_1 | 100%                | 95.8%               | 58.6%              |
+[info] | cluster_2 | 93.8%               | 95.8%               | 52.3%              |
+[info] | cluster_3 | 100%                | 100%                | 85.9%              |
+[info] | cluster_4 | 93.8%               | 100%                | 51.6%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 97.5%               | 97.5%               | 58.4%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] yolo11n_kitti_context_1 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_0 | 100%                | 93.8%               | 47.7%              |
+[info] | cluster_1 | 93.8%               | 100%                | 53.1%              |
+[info] | cluster_2 | 100%                | 100%                | 41.4%              |
+[info] | cluster_3 | 100%                | 100%                | 61.7%              |
+[info] | cluster_4 | 100%                | 89.6%               | 56.3%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 98.8%               | 96.7%               | 52%                |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] yolo11n_kitti_context_2 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_0 | 93.8%               | 100%                | 53.1%              |
+[info] | cluster_1 | 75%                 | 100%                | 61.7%              |
+[info] | cluster_2 | 68.8%               | 100%                | 25.8%              |
+[info] | cluster_3 | 100%                | 100%                | 66.4%              |
+[info] | cluster_4 | 100%                | 100%                | 53.1%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 87.5%               | 100%                | 52%                |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] yolo11n_kitti_context_3 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_2 | 62.5%               | 89.6%               | 40.6%              |
+[info] | cluster_3 | 75%                 | 100%                | 29.7%              |
+[info] | cluster_4 | 68.8%               | 62.5%               | 35.2%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 41.3%               | 50.4%               | 21.1%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] yolo11n_kitti Successful Partition and Allocation (duration: 35m 1s)
+[info] Compiling kernels of yolo11n_kitti_context_0...
+[info] Compiling kernels of yolo11n_kitti_context_1...
+[info] Compiling kernels of yolo11n_kitti_context_2...
+[info] Compiling kernels of yolo11n_kitti_context_3...
+[info] yolo11n_kitti Successful Kernel Compilation (duration: 1s)
+[info] Building HEF...
+[info] yolo11n_kitti Successful Compilation (duration: 35m 6s)
+[warning] argument of type 'DefuseParams' is not iterable
+[info] Saved HAR to: /mnt/d/hailo_work/build_l1_optmax/yolo11n_kitti_compiled.har
+wrote /mnt/d/hailo_work/build_l1_optmax/yolo11n_kitti_h10.hef (8035224 bytes, sha256 40abee46e822228e), 2121.6 s

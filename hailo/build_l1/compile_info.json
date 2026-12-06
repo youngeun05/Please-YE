@@ -1,0 +1,27 @@
+{
+  "dfc": "5.1.0",
+  "hw_arch": "hailo10h",
+  "onnx": "/mnt/c/\uc774\uc601\uc740 \ubaa8\ucee4\ud1a4/models/yolo11n_kitti_1248x384_fp32.onnx",
+  "onnx_sha256": "f7c13c8484c69965c2698ccacaabe7160b27d1cc68df78b5aa17a6a0184f47b6",
+  "calib": "/mnt/d/hailo_work/calib_1024.npy",
+  "calib_count": 1024,
+  "argv": [
+    "--onnx",
+    "/mnt/c/\uc774\uc601\uc740 \ubaa8\ucee4\ud1a4/models/yolo11n_kitti_1248x384_fp32.onnx",
+    "--calib",
+    "/mnt/d/hailo_work/calib_1024.npy",
+    "--out",
+    "/mnt/d/hailo_work/build_l1",
+    "--compile-only"
+  ],
+  "seconds": {
+    "compile": 457.2
+  },
+  "compiled_from": {
+    "har": "yolo11n_kitti_quantized.har",
+    "sha256": "455879c527408e166538587feaa3c5cae9168e4d8cc7ebaa2b365a9e84c9fc6a"
+  },
+  "alls": "normalization1 = normalization([0.0, 0.0, 0.0], [255.0, 255.0, 255.0])\nchange_output_activation(conv54, sigmoid)\nchange_output_activation(conv65, sigmoid)\nchange_output_activation(conv80, sigmoid)\nnms_postprocess(\"yolo11n_kitti_nms_config.json\", meta_arch=yolov8, engine=cpu)\nallocator_param(width_splitter_defuse=disabled)\nmodel_optimization_config(calibration, batch_size=8, calibset_size=64)\nmodel_optimization_flavor(optimization_level=1, compression_level=0)\n",
+  "hef_sha256": "235505b67d50733db1e3472fad98ff48ebb7bd7b1a132e3310610dff5785850b",
+  "hef_bytes": 5718384
+}

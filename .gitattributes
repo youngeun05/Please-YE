@@ -1,0 +1,7 @@
+# bench/ runs on the Raspberry Pi (Linux). Keep LF in the working tree even with
+# core.autocrlf=true: a CRLF run.sh fails under bash, and the harness logs run.sh's
+# SHA-256, which must be the same file on PC00 and on the Pi.
+bench/** text=auto eol=lf
+
+# Copies of harness output files: keep the bytes exactly as the harness wrote them on every checkout.
+results/finals_1206/harness_logs/** -text

@@ -1,0 +1,2 @@
+[0;93m2026-11-23 15:25:30.478131752 [W:onnxruntime:Default, device_discovery.cc:325 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:92 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[run.sh] backend=cpu-onnxruntime (onnxruntime 1.24.4, threads=4) model=yolo11n_kitti_1248x384_int8.onnx sha256=2d5477348402719ca713860b9d3bf317d8dbe9f88c2d38fb816286c571565d27 frames=30 frame_ids_sha256=0acec5094bfcf47e56531ba501594136603f4913473bcd8beadd431d6bbd9d63 conf=0.25 iou=0.7 max_det=300

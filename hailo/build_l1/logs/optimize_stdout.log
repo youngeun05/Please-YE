@@ -1,0 +1,56 @@
+~/hailo_dfc510/lib/python3.10/site-packages/hailo_sdk_client/runner/client_runner.py:15: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[info] Hailo HW architecture: hailo10h
+[info] Translation started on ONNX model yolo11n_kitti
+[info] Restored ONNX model yolo11n_kitti (completion time: 00:00:00.22)
+[info] Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:00.34)
+[info] Start nodes mapped from original model: 'images': 'yolo11n_kitti/input_layer1'.
+[info] End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+[info] Translation completed on ONNX model yolo11n_kitti (completion time: 00:00:01.04)
+[info] Saved HAR to: /mnt/d/hailo_work/build_l1/yolo11n_kitti.har
+heads: [{'stride': 8, 'reg_layer': 'conv51', 'cls_layer': 'conv54'}, {'stride': 16, 'reg_layer': 'conv62', 'cls_layer': 'conv65'}, {'stride': 32, 'reg_layer': 'conv77', 'cls_layer': 'conv80'}]
+[info] Loading model script commands to yolo11n_kitti from /mnt/d/hailo_work/build_l1/yolo11n_kitti.alls
+normalization1 = normalization([0.0, 0.0, 0.0], [255.0, 255.0, 255.0])
+change_output_activation(conv54, sigmoid)
+change_output_activation(conv65, sigmoid)
+change_output_activation(conv80, sigmoid)
+nms_postprocess("yolo11n_kitti_nms_config.json", meta_arch=yolov8, engine=cpu)
+allocator_param(width_splitter_defuse=disabled)
+model_optimization_config(calibration, batch_size=8, calibset_size=64)
+model_optimization_flavor(optimization_level=1, compression_level=0)
+calib (1024, 384, 1248, 3) uint8
+[info] Starting Model Optimization
+[info] Model received quantization params from the hn
+[info] MatmulDecompose skipped
+[info] Starting Mixed Precision
+[info] Add precision change Layer skipped
+[info] Add Normalization Layer skipped
+[info] Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.38)
+[info] LayerNorm Decomposition skipped
+[info] Starting Statistics Collector
+[info] Using dataset with 64 entries for calibration
+Calibration:  12%|█▎        | 8/64 [00:21<02:33,  2.73s/entries]
+Calibration:  25%|██▌       | 16/64 [00:22<00:54,  1.14s/entries]
+[info] Model Optimization Algorithm Statistics Collector is done (completion time is 00:00:24.81)
+[info] Starting Fix zp_comp Encoding
+[info] Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+[info] Starting Matmul Equalization
+[info] Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.02)
+[info] Starting MatmulDecomposeFix
+[info] Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+[info] Finetune encoding skipped
+[info] Starting Bias Correction
+[info] The algorithm Bias Correction will use up to 1.35 GB of storage space
+[info] Using dataset with 64 entries for Bias Correction
+[info] Model Optimization Algorithm Bias Correction is done (completion time is 00:10:43.13)
+[info] Adaround skipped
+[info] Quantization-Aware Fine-Tuning skipped
+[info] Starting Layer Noise Analysis
+Full Quant Analysis:  50%|█████     | 1/2 [01:04<01:04, 64.09s/iterations]
+Full Quant Analysis: 100%|██████████| 2/2 [01:05<00:00, 26.98s/iterations]
+Full Quant Analysis: 100%|██████████| 2/2 [01:05<00:00, 26.98s/iterations]
+Full Quant Analysis: 100%|██████████| 2/2 [01:05<00:00, 32.55s/iterations]
+[info] Model Optimization Algorithm Layer Noise Analysis is done (completion time is 00:01:09.72)
+[info] Model Optimization is done
+[info] Saved HAR to: /mnt/d/hailo_work/build_l1/yolo11n_kitti_quantized.har
+optimize exit=0

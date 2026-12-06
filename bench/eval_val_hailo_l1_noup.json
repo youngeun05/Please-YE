@@ -1,0 +1,18 @@
+{
+  "metric": "KITTI 2D Moderate AP40, strict class IoU",
+  "reference": {
+    "project": "open-mmlab/mmdetection3d",
+    "commit": "fe25f7a51d36e3702f961e198894580d83c4387b",
+    "file": "C:\\이영은 모커톤\\third_party\\mmdetection3d\\mmdet3d\\evaluation\\functional\\kitti_utils\\eval.py",
+    "execution": "python_fallback"
+  },
+  "split": "C:\\이영은 모커톤\\eval_val.txt",
+  "samples": 1000,
+  "class_ap40_moderate": {
+    "Car": 98.57636099856843,
+    "Pedestrian": 90.60207697388807,
+    "Cyclist": 93.00798979364805
+  },
+  "mean_ap40_moderate": 94.06214258870152,
+  "reference_report": "\n----------- AP11 Results ------------\n\nCar AP11@0.70, 0.70, 0.70:\nbbox AP11:97.8881, 95.4462, 95.7391\nCar AP11@0.70, 0.50, 0.50:\nbbox AP11:97.8881, 95.4462, 95.7391\nPedestrian AP11@0.50, 0.50, 0.50:\nbbox AP11:89.7306, 87.6164, 85.0303\nPedestrian AP11@0.50, 0.25, 0.25:\nbbox AP11:89.7306, 87.6164, 85.0303\nCyclist AP11@0.50, 0.50, 0.50:\nbbox AP11:90.9091, 89.4077, 87.5121\nCyclist AP11@0.50, 0.25, 0.25:\nbbox AP11:90.9091, 89.4077, 87.5121\n\nOverall AP11@easy, moderate, hard:\nbbox AP11:92.8426, 90.8234, 89.4271\n\n----------- AP40 Results ------------\n\nCar AP40@0.70, 0.70, 0.70:\nbbox AP40:99.3623, 98.5764, 97.7402\nCar AP40@0.70, 0.50, 0.50:\nbbox AP40:99.3623, 98.5764, 97.7402\nPedestrian AP40@0.50, 0.50, 0.50:\nbbox AP40:94.1243, 90.6021, 88.2764\nPedestrian AP40@0.50, 0.25, 0.25:\nbbox AP40:94.1243, 90.6021, 88.2764\nCyclist AP40@0.50, 0.50, 0.50:\nbbox AP40:97.4148, 93.0080, 89.9342\nCyclist AP40@0.50, 0.25, 0.25:\nbbox AP40:97.4148, 93.0080, 89.9342\n\nOverall AP40@easy, moderate, hard:\nbbox AP40:96.9671, 94.0621, 91.9836\n"
+}

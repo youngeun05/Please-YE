@@ -1,0 +1,39 @@
+~/hailo_dfc510/lib/python3.10/site-packages/hailo_sdk_client/runner/client_runner.py:15: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[info] Hailo HW architecture: hailo10h
+[info] Setting NMS score threshold to 0.001
+[info] Using 1 GPU for inference
+raw output: ndarray (64, 3, 5, 300) float32
+  64/1000  (27s)
+[info] Using 1 GPU for inference
+  128/1000  (45s)
+[info] Using 1 GPU for inference
+  192/1000  (62s)
+[info] Using 1 GPU for inference
+  256/1000  (80s)
+[info] Using 1 GPU for inference
+  320/1000  (98s)
+[info] Using 1 GPU for inference
+  384/1000  (116s)
+[info] Using 1 GPU for inference
+  448/1000  (134s)
+[info] Using 1 GPU for inference
+  512/1000  (152s)
+[info] Using 1 GPU for inference
+  576/1000  (170s)
+[info] Using 1 GPU for inference
+  640/1000  (188s)
+[info] Using 1 GPU for inference
+  704/1000  (205s)
+[info] Using 1 GPU for inference
+  768/1000  (223s)
+[info] Using 1 GPU for inference
+  832/1000  (241s)
+[info] Using 1 GPU for inference
+  896/1000  (259s)
+[info] Using 1 GPU for inference
+  960/1000  (277s)
+[info] Using 1 GPU for inference
+  1000/1000  (294s)
+wrote emu_quantized_internal_val.npz: (1000, 3, 300, 5), boxes above conf 10807, 294s
+emulate exit=0

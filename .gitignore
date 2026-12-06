@@ -37,3 +37,8 @@ Thumbs.db
 models/*.zip
 please-ye-models.zip
 models_640/
+
+# Finals bench: local copies and outputs (model from Release prelim-v1, KITTI frames, predictions)
+bench/models/
+bench/frames/
+bench/preds/
