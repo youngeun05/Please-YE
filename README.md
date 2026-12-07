@@ -1,5 +1,8 @@
 # Please-YE — KITTI 2D 객체 검출 INT8 최적화 (트랙 2 지정주제)
 
+> **본선(2026년 12월, Raspberry Pi 5 + Hailo-10H)**: 진행 상황 [본선진행현황1206.md](본선진행현황1206.md) · 결과보고서 초안 [결과보고서_초안.md](결과보고서_초안.md) · 측정 기록과 실험 [results/finals_1206/](results/finals_1206/) · 최종 측정 코드 [bench/](bench/), HEF 변환 [hailo/](hailo/).
+> 아래는 예선(2026-11-01, Release `prelim-v1`) 재현 안내입니다.
+
 YOLO11n을 KITTI로 학습하고, ONNX Runtime 정적 INT8 양자화(PTQ)로 최적화한 결과를 재현하는 레포입니다.
 **GPU 없이 CPU만으로** 아래 명령을 따라 하면 보고서의 정확도와 속도 숫자가 다시 나옵니다.
 

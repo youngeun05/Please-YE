@@ -1,0 +1,20 @@
+{
+  "cond": "blur",
+  "cond_label": "흔들림 (가로 9픽셀 모션 블러)",
+  "backend": "hailo10h",
+  "runtime": "hailort 5.1.1, yolo11n_kitti_h10.hef, input 1248x384 letterbox scaleup=True NHCW, HailoRT NMS score>=0.001 iou=0.7 max/class=300",
+  "model": "yolo11n_kitti_h10.hef",
+  "model_sha256": "40abee46e822228e83761e63d3dd48a8522e711d8ceeae8f3e0efde87b520ed6",
+  "split": "eval_val.txt",
+  "split_ids": 1000,
+  "split_ids_sha256": "fe94b4412be220ac3e6bc19784e1749fb3b0c6abdb0ed1e59b3dca8d4a7b55aa",
+  "conf": 0.001,
+  "iou": 0.7,
+  "max_det": 300,
+  "detections": 5161,
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "opencv": "4.10.0",
+  "machine": "aarch64",
+  "seconds": 46.4
+}

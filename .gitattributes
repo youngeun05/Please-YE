@@ -7,3 +7,5 @@ bench/** text=auto eol=lf
 results/finals_1206/harness_logs/** -text
 results/finals_1206/experiments_1206/results/logs/** -text
 results/finals_1206/experiments_1206/results/progress.log -text
+results/finals_1206/experiments_1207/results/logs/** -text
+results/finals_1206/experiments_1207/results/progress_1207.log -text

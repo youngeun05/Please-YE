@@ -1,0 +1,106 @@
+{
+ "team": "영은아부탁해",
+ "label": "test",
+ "harness_version": "0.9.2",
+ "elapsed_s": 180.04,
+ "iterations": 15063,
+ "throughput_per_s": 83.6633,
+ "cold_start_s": 0.752,
+ "latency_ms": {
+  "total": {
+   "n": 15063,
+   "p50": 11.755,
+   "p90": 12.5,
+   "p99": 12.753,
+   "min": 10.763,
+   "max": 13.048,
+   "mean": 11.874
+  },
+  "pre": {
+   "n": 15063,
+   "p50": 2.275,
+   "p90": 3.055,
+   "p99": 3.085,
+   "min": 1.757,
+   "max": 3.321,
+   "mean": 2.452
+  },
+  "infer": {
+   "n": 15063,
+   "p50": 9.125,
+   "p90": 9.319,
+   "p99": 9.486,
+   "min": 8.699,
+   "max": 9.726,
+   "mean": 9.124
+  },
+  "post": {
+   "n": 15063,
+   "p50": 0.286,
+   "p90": 0.315,
+   "p99": 0.34,
+   "min": 0.224,
+   "max": 0.378,
+   "mean": 0.291
+  }
+ },
+ "per_minute": [
+  {
+   "minute": 0,
+   "n": 5025,
+   "p50": 11.71,
+   "p99": 12.709,
+   "temp_max": 50.1,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 1,
+   "n": 5004,
+   "p50": 11.805,
+   "p99": 12.794,
+   "temp_max": 51.2,
+   "cpu_khz_min": 1800000
+  },
+  {
+   "minute": 2,
+   "n": 5034,
+   "p50": 11.767,
+   "p99": 12.76,
+   "temp_max": 51.8,
+   "cpu_khz_min": 1800000
+  }
+ ],
+ "latency_drift_last_over_first": 1.0049,
+ "latency_drift_excl_first_min": 0.9968,
+ "peak_rss_mb": 117.0,
+ "peak_rss_sampled_mb": 117.0,
+ "peak_rss_direct_child_mb": 117.0,
+ "proc_count_max": 1,
+ "temp_max_c": 51.8,
+ "temp_start_c": 46.9,
+ "cpu_khz_min": 1800000,
+ "reported_time_over_elapsed": 0.9934,
+ "avg_in_flight": 0.9934,
+ "segment_sum_over_total_p50": 0.9995,
+ "quality_reported": {},
+ "malformed_lines": 0,
+ "child_exit_code": 0,
+ "needed_sigkill": false,
+ "env_after": {
+  "temp": {
+   "ok": true,
+   "rc": 0,
+   "raw": "temp=49.9'C"
+  },
+  "clock_arm": {
+   "ok": true,
+   "rc": 0,
+   "raw": "frequency(0)=2400033792"
+  },
+  "throttled": {
+   "ok": true,
+   "rc": 0,
+   "raw": "throttled=0x0"
+  }
+ }
+}

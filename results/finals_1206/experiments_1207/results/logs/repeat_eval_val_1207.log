@@ -1,0 +1,12 @@
+  100/1000  (2s)
+  200/1000  (5s)
+  300/1000  (7s)
+  400/1000  (9s)
+  500/1000  (11s)
+  600/1000  (14s)
+  700/1000  (16s)
+  800/1000  (18s)
+  900/1000  (21s)
+  1000/1000  (23s)
+저장: /home/pleaseye/exp/preds/eval_val_1207  (manifest.json 포함)
+PC00 에서 채점: python scripts/evaluate_kitti.py --kitti-root <KITTI> --split splits/eval_val.txt --predictions <이 폴더> --output <결과.json>

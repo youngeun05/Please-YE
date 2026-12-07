@@ -1,0 +1,105 @@
+2026-12-07 14:59:37 1207: audio services: inactive inactive inactive
+2026-12-07 14:59:37 start repeat_eval_val_1207
+2026-12-07 15:00:00 end   repeat_eval_val_1207 exit 0 | vs ~/bench/preds/eval_val_final: 0 differing | vs zip eval/predictions: 0 differing
+2026-12-07 15:00:20 start acc_dark
+2026-12-07 15:00:51 end   acc_dark exit 0 |   dark 1000/1000 (30s)
+2026-12-07 15:00:51 start acc_bright
+2026-12-07 15:01:22 end   acc_bright exit 0 |   bright 1000/1000 (30s)
+2026-12-07 15:01:22 start acc_noise
+2026-12-07 15:02:47 end   acc_noise exit 0 |   noise 1000/1000 (84s)
+2026-12-07 15:02:47 start acc_blur
+2026-12-07 15:03:34 end   acc_blur exit 0 |   blur 1000/1000 (46s)
+2026-12-07 15:03:34 start acc_fog
+2026-12-07 15:04:04 end   acc_fog exit 0 |   fog 1000/1000 (30s)
+2026-12-07 15:04:04 start acc_jpeg
+2026-12-07 15:04:33 end   acc_jpeg exit 0 |   jpeg 1000/1000 (28s)
+clean 30 frames
+2026-12-07 15:05:04 start speed_clean_2min (/home/pleaseye/exp/s_clean, 2 min)
+2026-12-07 15:07:05 end   speed_clean_2min exit 0 |  처리율 85.1743 /s| 지연 p50/p99 11.673 / 12.089 ms| 피크 메모리 116.6 MB| 최고 온도 50.1 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+dark 30 frames
+2026-12-07 15:07:51 start speed_dark_2min (/home/pleaseye/exp/s_dark, 2 min)
+2026-12-07 15:09:52 end   speed_dark_2min exit 0 |  처리율 85.0856 /s| 지연 p50/p99 11.666 / 12.098 ms| 피크 메모리 116.6 MB| 최고 온도 49.0 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+bright 30 frames
+2026-12-07 15:10:38 start speed_bright_2min (/home/pleaseye/exp/s_bright, 2 min)
+2026-12-07 15:12:39 end   speed_bright_2min exit 0 |  처리율 84.9699 /s| 지연 p50/p99 11.68 / 12.083 ms| 피크 메모리 116.6 MB| 최고 온도 49.0 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+noise 30 frames
+2026-12-07 15:13:27 start speed_noise_2min (/home/pleaseye/exp/s_noise, 2 min)
+2026-12-07 15:15:27 end   speed_noise_2min exit 0 |  처리율 85.2812 /s| 지연 p50/p99 11.641 / 12.099 ms| 피크 메모리 116.6 MB| 최고 온도 49.6 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+blur 30 frames
+2026-12-07 15:16:14 start speed_blur_2min (/home/pleaseye/exp/s_blur, 2 min)
+2026-12-07 15:18:15 end   speed_blur_2min exit 0 |  처리율 85.5762 /s| 지연 p50/p99 11.596 / 11.896 ms| 피크 메모리 116.6 MB| 최고 온도 49.0 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+fog 30 frames
+2026-12-07 15:19:01 start speed_fog_2min (/home/pleaseye/exp/s_fog, 2 min)
+2026-12-07 15:21:02 end   speed_fog_2min exit 0 |  처리율 85.6446 /s| 지연 p50/p99 11.585 / 11.926 ms| 피크 메모리 116.6 MB| 최고 온도 51.8 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+jpeg 30 frames
+2026-12-07 15:21:48 start speed_jpeg_2min (/home/pleaseye/exp/s_jpeg, 2 min)
+2026-12-07 15:23:49 end   speed_jpeg_2min exit 0 |  처리율 85.0609 /s| 지연 p50/p99 11.675 / 12.075 ms| 피크 메모리 116.6 MB| 최고 온도 50.1 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 15:24:34 started 4 CPU burners at nice 19
+2026-12-07 15:24:34 start load4_nice19_5min (/home/pleaseye/bench, 5 min)
+2026-12-07 15:29:34 end   load4_nice19_5min exit 0 |  처리율 68.3093 /s| 지연 p50/p99 14.992 / 17.322 ms| 피크 메모리 116.6 MB| 최고 온도 60.0 ℃| 프로세스 수 3개 (피크 메모리는 그룹 합)
+2026-12-07 15:29:34 stopped CPU burners
+2026-12-07 15:30:34 started 8 CPU burners at nice 19
+2026-12-07 15:30:34 start load8_nice19_5min (/home/pleaseye/bench, 5 min)
+2026-12-07 15:35:35 end   load8_nice19_5min exit 0 |  처리율 58.3147 /s| 지연 p50/p99 17.261 / 23.95 ms| 피크 메모리 116.6 MB| 최고 온도 60.6 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 15:35:35 stopped CPU burners
+2026-12-07 15:37:05 started 4 CPU burners at nice 19
+2026-12-07 15:37:05 start load4_nice19_30min (/home/pleaseye/bench, 30 min)
+2026-12-07 16:07:07 end   load4_nice19_30min exit 0 |  처리율 68.2938 /s| 지연 p50/p99 15.134 / 17.1 ms| 피크 메모리 116.6 MB| 최고 온도 61.1 ℃| 프로세스 수 2개 (피크 메모리는 그룹 합)
+2026-12-07 16:07:07 stopped CPU burners
+2026-12-07 16:07:07 1207 DONE
+/home/pleaseye/exp/v_base/run.sh affinity - cv2 - gc_off False
+/home/pleaseye/exp/v_core3/run.sh affinity 3 cv2 - gc_off False
+/home/pleaseye/exp/v_core23/run.sh affinity 2,3 cv2 - gc_off False
+/home/pleaseye/exp/v_cv1/run.sh affinity - cv2 1 gc_off False
+/home/pleaseye/exp/v_core3_cv1/run.sh affinity 3 cv2 1 gc_off False
+/home/pleaseye/exp/v_core3_cv1_gc/run.sh affinity 3 cv2 1 gc_off True
+2026-12-07 16:09:31 start trial_base_3min (/home/pleaseye/exp/v_base, 3 min)
+2026-12-07 16:12:31 end   trial_base_3min exit 0 |  처리율 85.1452 /s| 지연 p50/p99 11.682 / 12.068 ms| 피크 메모리 116.6 MB| 최고 온도 50.7 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:13:16 start trial_core3_3min (/home/pleaseye/exp/v_core3, 3 min)
+2026-12-07 16:16:17 end   trial_core3_3min exit 0 |  처리율 70.2592 /s| 지연 p50/p99 14.069 / 15.469 ms| 피크 메모리 116.4 MB| 최고 온도 51.2 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:17:02 start trial_core23_3min (/home/pleaseye/exp/v_core23, 3 min)
+2026-12-07 16:20:02 end   trial_core23_3min exit 0 |  처리율 75.4576 /s| 지연 p50/p99 13.182 / 13.583 ms| 피크 메모리 116.5 MB| 최고 온도 49.6 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:20:47 start trial_cv1_3min (/home/pleaseye/exp/v_cv1, 3 min)
+2026-12-07 16:23:48 end   trial_cv1_3min exit 0 |  처리율 65.5639 /s| 지연 p50/p99 15.165 / 15.804 ms| 피크 메모리 116.5 MB| 최고 온도 49.6 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:24:33 start trial_core3_cv1_3min (/home/pleaseye/exp/v_core3_cv1, 3 min)
+2026-12-07 16:27:34 end   trial_core3_cv1_3min exit 0 |  처리율 70.3714 /s| 지연 p50/p99 14.05 / 15.455 ms| 피크 메모리 116.5 MB| 최고 온도 51.2 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:28:19 start trial_core3_cv1_gc_3min (/home/pleaseye/exp/v_core3_cv1_gc, 3 min)
+2026-12-07 16:31:19 end   trial_core3_cv1_gc_3min exit 0 |  처리율 70.1691 /s| 지연 p50/p99 14.033 / 15.471 ms| 피크 메모리 116.5 MB| 최고 온도 51.8 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:32:04 start trial_base_again_3min (/home/pleaseye/exp/v_base, 3 min)
+2026-12-07 16:35:05 end   trial_base_again_3min exit 0 |  처리율 85.0848 /s| 지연 p50/p99 11.69 / 12.079 ms| 피크 메모리 116.6 MB| 최고 온도 50.1 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:35:50 1207b DONE
+2026-12-07 16:37:10 start iso_core3_alone_3min (~/bench on cores 3, 3 min)
+2026-12-07 16:40:11 end   iso_core3_alone_3min exit 0 |  처리율 70.0885 /s| 지연 p50/p99 14.044 / 15.417 ms| 피크 메모리 116.4 MB| 최고 온도 51.2 ℃| 프로세스 수 2개 (피크 메모리는 그룹 합)
+2026-12-07 16:40:56 started 3 CPU burners on cores 0-2
+2026-12-07 16:40:56 start iso_core3_load3_5min (~/bench on cores 3, 5 min)
+2026-12-07 16:45:57 end   iso_core3_load3_5min exit 0 |  처리율 70.3959 /s| 지연 p50/p99 14.061 / 14.457 ms| 피크 메모리 116.4 MB| 최고 온도 60.6 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:45:57 stopped CPU burners (0 left)
+2026-12-07 16:46:57 started 6 CPU burners on cores 0-2
+2026-12-07 16:46:57 start iso_core3_load6_5min (~/bench on cores 3, 5 min)
+2026-12-07 16:51:57 end   iso_core3_load6_5min exit 0 |  처리율 70.3328 /s| 지연 p50/p99 14.071 / 14.469 ms| 피크 메모리 116.4 MB| 최고 온도 60.0 ℃| 프로세스 수 2개 (피크 메모리는 그룹 합)
+2026-12-07 16:51:57 stopped CPU burners (0 left)
+2026-12-07 16:51:57 1207c DONE
+/home/pleaseye/exp/v_base2/run.sh affinity - cv2 - gc_off False
+/home/pleaseye/exp/v_cv2t/run.sh affinity - cv2 2 gc_off False
+/home/pleaseye/exp/v_cv3t/run.sh affinity - cv2 3 gc_off False
+/home/pleaseye/exp/v_cv8t/run.sh affinity - cv2 8 gc_off False
+2026-12-07 16:53:23 start trial_base2_3min (/home/pleaseye/exp/v_base2, 3 min)
+2026-12-07 16:56:24 end   trial_base2_3min exit 0 |  처리율 84.9372 /s| 지연 p50/p99 11.713 / 12.099 ms| 피크 메모리 116.6 MB| 최고 온도 51.2 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 16:57:09 start trial_cv2t_3min (/home/pleaseye/exp/v_cv2t, 3 min)
+2026-12-07 17:00:09 end   trial_cv2t_3min exit 0 |  처리율 75.6606 /s| 지연 p50/p99 13.143 / 13.561 ms| 피크 메모리 116.5 MB| 최고 온도 50.7 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:00:54 start trial_cv3t_3min (/home/pleaseye/exp/v_cv3t, 3 min)
+2026-12-07 17:03:55 end   trial_cv3t_3min exit 0 |  처리율 80.0495 /s| 지연 p50/p99 12.43 / 12.796 ms| 피크 메모리 116.6 MB| 최고 온도 50.1 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:04:40 start trial_cv8t_3min (/home/pleaseye/exp/v_cv8t, 3 min)
+2026-12-07 17:07:40 end   trial_cv8t_3min exit 0 |  처리율 83.6633 /s| 지연 p50/p99 11.755 / 12.753 ms| 피크 메모리 117.0 MB| 최고 온도 51.8 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:08:25 start trial_base2_again_3min (/home/pleaseye/exp/v_base2, 3 min)
+2026-12-07 17:11:26 end   trial_base2_again_3min exit 0 |  처리율 85.0705 /s| 지연 p50/p99 11.695 / 12.067 ms| 피크 메모리 116.6 MB| 최고 온도 51.2 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:12:11 1207d DONE
+2026-12-07 17:13:42 started 2 CPU burners on cores 0-1
+2026-12-07 17:13:42 start iso_core23_load2_5min (~/bench on cores 2-3, 5 min)
+2026-12-07 17:18:43 end   iso_core23_load2_5min exit 0 |  처리율 81.1236 /s| 지연 p50/p99 12.276 / 12.641 ms| 피크 메모리 116.5 MB| 최고 온도 59.5 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:18:43 stopped CPU burners (0 left)
+2026-12-07 17:19:43 started 4 CPU burners on cores 0-1
+2026-12-07 17:19:43 start iso_core23_load4_5min (~/bench on cores 2-3, 5 min)
+2026-12-07 17:24:43 end   iso_core23_load4_5min exit 0 |  처리율 81.1702 /s| 지연 p50/p99 12.269 / 12.623 ms| 피크 메모리 116.5 MB| 최고 온도 60.0 ℃| 프로세스 수 1개 (피크 메모리는 그룹 합)
+2026-12-07 17:24:43 stopped CPU burners (0 left)
+2026-12-07 17:24:43 1207e DONE
