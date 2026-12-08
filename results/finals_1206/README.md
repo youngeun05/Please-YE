@@ -9,6 +9,7 @@
 | `experiments_1206/` | 12/6 추가 실험 스크립트(`pi/`)와 분석 스크립트(`analyze.py`). 결과는 `experiments_1206/results/`: `summary.md`(자동 생성 표), 그림 4개, `progress.log`(Pi 실행 기록), `logs/<측정 이름>/`(위와 같은 작은 하네스 파일), `logs/<측정 이름>.console.log`, 사진별 지연 `logs/diverse_latency_eval_val.csv`, NPU 단독 측정 `logs/hailortcli2_*`(`hailortcli_*`는 Hailo-10H가 거부한 예전 명령의 오류 기록), Pi 전원 관리 칩 기록 `logs/power_*.pmic.txt`, NPU 휴지 확인 `logs/idle_probe/`(`idle_probe.console.log`는 같은 내용의 화면 출력). 이 폴더에서 `python analyze.py results`로 요약과 그림을 다시 만들 수 있다 |
 | `experiments_1207/` | 12/7 추가 실험(12–20번): NPU 결과 반복성, 사진 조건 6가지에서의 정확도(FP32와 비교)·속도, CPU를 다른 프로그램과 나눠 쓸 때(우선순위, `taskset` 전용 코어), 속도 개선 시험. 스크립트 `pi/`, 분석 `analyze_1207.py`, 채점 결과 `scores/`, 결과 `results/`(`summary.md`, 그림 3개, 작은 하네스 파일). 설명은 [`README`](experiments_1207/README.md) |
 | `final_run_tools/` | 공식 조건 측정 보조 스크립트(재부팅을 기다렸다가 2분 뒤 하네스를 띄움, 캐시 비우기 모의) |
+| `repro_1208/` | 12/8 재현 확인: 제출 zip만으로 정확도 다시 채점, 사진 조건 예측 14세트 다시 채점, 분석 표 다시 만들기, 예선 FP32 ONNX에서 HEF를 처음부터 다시 만들어 Pi에서 정확도 비교. 설명은 [`README`](repro_1208/README.md) |
 
 ## 하네스 측정 목록
 

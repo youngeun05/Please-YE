@@ -11,10 +11,12 @@ import csv
 import json
 import re
 import statistics as st
+import sys
 from pathlib import Path
 
 import matplotlib
 
+sys.stdout.reconfigure(encoding="utf-8")  # the summary printed at the end has "−"; a Korean Windows console (cp949) crashed on it
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 

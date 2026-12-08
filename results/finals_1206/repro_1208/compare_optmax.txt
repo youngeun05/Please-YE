@@ -1,0 +1,23 @@
+== yolo11n_kitti_quantized.har
+  yolo11n_kitti.alls: SAME (498 / 498 bytes)
+  yolo11n_kitti.fp.hn: SAME (131595 / 131595 bytes)
+  yolo11n_kitti.fpo.npz: SAME (10423096 / 10423096 bytes)
+  yolo11n_kitti.hn: DIFF (167307 / 167307 bytes)
+  yolo11n_kitti.ho.npz: DIFF (31419571 / 31419571 bytes)
+    arrays 11543, differing 126; quant_kernel values 2580021, differing 1; max relative difference of differing float arrays 0.05556
+    differing kinds: {'supported_states': 1, 'mean:0': 16, 'energy:0': 16, 'max:0': 16, 'min:0': 16, 'stats_limvals:0': 11, 'output_factors:0': 3, 'slopes_mantissas:0': 3, 'output_scale:0:0': 12, 'input_scale:0:0': 11, 'output_scales:0': 4, 'bias:0': 6, 'kernel_scale:0': 4, 'quant_kernel:0': 1, 'output_zero_point:0:0': 1, 'bias_0:0': 1, 'input_zero_point:0:0': 1, 'input_scales:0': 3}
+  yolo11n_kitti.metadata.json: SAME (1006 / 1006 bytes)
+  yolo11n_kitti.modification_params.npz: SAME (1026 / 1026 bytes)
+  yolo11n_kitti.modifications_meta_data.json: SAME (1274 / 1274 bytes)
+  yolo11n_kitti.native.hn: SAME (127059 / 127059 bytes)
+  yolo11n_kitti.nms.json: SAME (872 / 872 bytes)
+  yolo11n_kitti.npz: SAME (10411384 / 10411384 bytes)
+  yolo11n_kitti.original_model_meta.json: DIFF (459707 / 459707 bytes)
+  yolo11n_kitti.postprocess.onnx: DIFF (123999 / 123999 bytes)
+  yolo11n_kitti.q.npz: DIFF (4056544 / 4056544 bytes)
+    arrays 3188, differing 24; quant_kernel values 0, differing 0; max relative difference of differing float arrays 2.186e-06
+    differing kinds: {'qp_out:0': 4, 'limvals_out:0': 4, 'output_scales:0': 4, 'kernel:0': 1, 'bias:0': 1, 'bias_q:0': 1, 'qp_in:0': 3, 'limvals_in:0': 3, 'input_scales:0': 3}
+  yolo11n_kitti.stats.npz: DIFF (3824352 / 3824352 bytes)
+    arrays 3401, differing 476; quant_kernel values 0, differing 0; max relative difference of differing float arrays 7.88e+11
+    differing kinds: {'clip_values': 6, 'channel': 143, 'numeric': 144, 'native': 143, 'noise_energy': 12, 'partial_snr': 6, 'signal_energy': 6, 'hist': 8, 'bin_edges': 4, 'snr': 4}
+== yolo11n_kitti_h10.hef: sizes 8035224 / 8035224, differing bytes 72

@@ -1,0 +1,16 @@
+# Pi check of the HEFs rebuilt on 12/8 (Raspberry Pi 5 + Hailo-10H, HailoRT 5.1.1, files only under ~/exp/repro_1208)
+# command: cd ~/bench && .venv/bin/python predict_split.py --backend hailo --model <hef> --images ~/kitti/training/image_2 \
+#          --split ~/splits/eval_val.txt --out ~/exp/repro_1208/<preds>     (score threshold 0.001, as for eval/)
+# compared with ~/bench/preds/eval_val_final (= zip eval/predictions), scored with the zip's eval/ scorer on the PC
+
+rebuilt default-compile HEF (build_l1, sha256 41537599...)
+  prediction files differing from the submitted predictions: 8 of 1000 (one box coordinate off by 0.01 px each; same line counts, 10931 lines)
+    001741 002798 002911 003473 004748 005386 006473 007156
+  eval_val Moderate AP40: mean 94.31534317638709, Car 98.7826259893675, Pedestrian 91.93688610189687, Cyclist 92.22651743789689
+  -> identical to expected_result.json
+
+rebuilt final HEF (build_l1_optmax, compiler_optimization_level=max, sha256 8ac111f9..., 8,035,224 bytes = submitted 40abee46... size, 72 bytes differ)
+  prediction files differing from the submitted predictions: the same 8 of 1000 (0.01 px), identical to the rebuilt default-compile HEF's predictions
+  eval_val Moderate AP40: mean 94.31534317638709, Car 98.7826259893675, Pedestrian 91.93688610189687, Cyclist 92.22651743789689
+  -> identical to expected_result.json
+~/bench untouched (HEF 40abee46..., run.sh c1b7f999...)

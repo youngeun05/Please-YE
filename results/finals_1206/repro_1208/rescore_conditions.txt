@@ -1,0 +1,15 @@
+# condition  rescored_mean  stored_mean  verdict   (12/8, Windows, .venv Python 3.11, numpy only)
+clean_fp32 94.0773 94.0773 SAME
+clean_npu 94.3153 94.3153 SAME
+bright_fp32 93.7493 93.7493 SAME
+bright_npu 93.6146 93.6146 SAME
+dark_fp32 92.353 92.353 SAME
+dark_npu 91.5055 91.5055 SAME
+jpeg_fp32 89.1151 89.1151 SAME
+jpeg_npu 88.7735 88.7735 SAME
+noise_fp32 80.9232 80.9232 SAME
+noise_npu 79.4423 79.4423 SAME
+fog_fp32 63.4752 63.4752 SAME
+fog_npu 63.8969 63.8969 SAME
+blur_fp32 52.5784 52.5784 SAME
+blur_npu 51.9487 51.9487 SAME
